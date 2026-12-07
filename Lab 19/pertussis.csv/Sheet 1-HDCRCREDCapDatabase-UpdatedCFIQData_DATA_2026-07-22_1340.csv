@@ -1,0 +1,766 @@
+record_id2,redcap_event_name,interfered_with_activities,cfiq_pv_2_drop,cfiq_pv_3_dressing,cfiq_pv_4_feeding,cfiq_pv_5_walking,cfiq_pv_6_sleep,cfiq_pv_7_speech,cfiq_pv_8_concentrate,cfiq_pv_9_falls,cfiq_pv_10_cars,cfiq_pv_11_embarrassment,cfiq_pv_12_hobbies,cfiq_pv_13_avoid,cfiq_pv_14_work,age_at_visit_cog,cfiq_cv_1_writing,cfiq_cv_2_drop,cfiq_cv_3_dressing,cfiq_cv_4_feeding,cfiq_cv_5_walking,cfiq_cv_6_sleep,cfiq_cv_7_speech,cfiq_cv_8_concentrate,cfiq_cv_9_falls,cfiq_cv_10_cars,cfiq_cv_11_embarrassment,cfiq_cv_12_hobbies,cfiq_cv_13_avoidance,cfiq_cv_14_work,tms,patient_name,medications,cfiq_patient_total_score,cfiq_companion_total_score,tmc,date_visit,score,total_score_sdq_v2
+1656,follow_up_11_arm_1,4,4,4,4,4,4,3,4,3,4,4,4,4,4,51,4,4,4,4,4,4,4,4,4,4,2,4,4,4,84,Melissa Fillare,,54,54,14,2026-04-02,,38
+5988,follow_up_11_arm_1,0,0,0,0,1,1,0,0,1,0,1,0,0,0,74,4,3,1,0,4,2,1,0,4,1,0,0,0,0,26,Jan Neil,,4,20,6,2025-12-02,,0
+6008,follow_up_23_arm_1,3,3,3,3,3,3,3,3,3,3,3,3,3,1,62,3,2,3,3,4,0,3,3,4,3,1,4,0,4,36,Suzanne Steevens ,,40,37,3,2026-02-20,,41
+7017,follow_up_18_arm_1,1,1,0,1,2,0,2,2,1,1,1,2,2,1,56,,,,,,,,,,,,,,,10,Lisa Hein,"Austedo XR for movement, 30 mg qAM orally, ongoing  Modafinil for HD, 200 mg qAM orally, ongoing  Sertraline for HD, 50 mg qPM orally, ongoing",17,,3,2026-04-15,,16
+7032,follow_up_16_arm_1,1,2,1,1,0,0,1,1,3,0,2,2,0,0,46,0,2,0,0,2,1,1,1,1,0,1,1,0,0,16,Ajay Saini,,14,10,7,2025-09-29,,1
+7046,follow_up_18_arm_1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66,,,,,,,,,,,,,,,1,Kenneth Serbin,"(lexapro, depression, 10 mg, morning, everyday, oral, 2006, ongoing)  (risperdal, anxiety, 0.375 mg, morning and night, everyday, oral, 2006, ongoing)  (simvastatin, cholesterol, 30 mg, night, everyday, oral, 2010, ongoing)  (alfazosin, urination, morning, everyday, oral, 2025, ongoing)",0,,0,2026-02-13,,0
+7172,follow_up_10_arm_1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,46,,,,,,,,,,,,,,,0,Jason Corona,,0,,0,2025-05-29,,2
+7195,follow_up_21_arm_1,3,4,3,4,4,,,,,,,,,,55,3,3,3,2,2,3,2,3,3,1,1,2,1,1,31,Madelyn Pohl (Gwen),,18,30,4,2026-02-09,,28
+7226,follow_up_5_arm_1,2,4,2,0,1,0,0,4,4,0,0,3,2,0,38,1,1,1,2,1,0,0,1,0,0,0,1,0,0,11,Raquel Rodriguez,,22,8,2,2025-06-13,,0
+7263,follow_up_11_arm_1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,45,,,,,,,,,,,,,,,4,Doug Hill,androgel/low testoterone/1.6m/AM/daily/topical/ongoing  losartan/high bp/50mg/AM/daily/PO/ongoing  Adderall/ADHD/10mg/2xday/daily/PO/ongoing  ropinirole/restless leg syndrome/.25mg/night/daily/PO/ongoing  Fluoxetine/depression/20mg/AM/daily/PO/ongoing,2,,0,2026-04-20,,2.5
+7279,follow_up_5_arm_1,4,4,0,0,2,0,2,3,3,2,0,0,0,0,61,4,2,2,3,1,0,3,0,0,0,1,0,0,4,17,Mario Gonzalez,,20,20,4,2025-08-19,,19
+7331,follow_up_9_arm_1,2,1,2,1,2,0,2,2,3,2,4,3,4,2,74,0,2,4,2,4,0,4,4,3,1,0,2,1,4,68,Cheryl Denny,,30,31,7,2026-04-29,,13
+7338,follow_up_10_arm_1,0,2,2,0,2,0,2,2,2,2,0,2,2,0,63,2,4,2,1,3,1,3,1,2,1,3,2,1,,41,Judy Melville,,18,26,11,2026-02-20,,
+7381,follow_up_7_arm_1,1,1,1,0,2,0,1,2,0,1,1,3,1,0,71,,,,,,,,,,,,,,,33,Kathryn Huff,,14,,4,2026-01-15,,4
+7388,follow_up_7_arm_1,3,3,0,0,3,3,4,3,2,0,3,0,1,0,59,,,,,,,,,,,,,,,19,Christy Figueroa,,25,,4,2026-02-12,,13
+7391,follow_up_3_arm_1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,,,,,,,,,,,,,,,0,Marissa Lujan ,,0,,0,2026-06-29,,0
+7395,follow_up_5_arm_1,0,1,0,0,1,0,1,0,1,0,0,1,0,0,69,1,1,0,0,1,1,0,0,1,1,1,1,0,0,32,Gary Seigel,,5,8,8,2025-05-20,,6
+7395,follow_up_6_arm_1,0,1,0,0,1,0,0,0,1,0,0,0,0,0,69,1,2,1,1,1,0,0,0,1,1,0,0,0,0,31,Gary Seigel,gabapentin/300mg/AM/night/daily/PO/2020/ongoing,3,8,8,2026-04-27,,1
+7406,follow_up_7_arm_1,2,3,0,0,2,2,2,2,1,1,1,2,2,2,42,3,3,3,2,2,4,2,3,2,1,1,2,2,2,18,Kevin Hooper,"Aspirin, 81mg, 1x, daily, AM  (Prozac) Fluoxetine, 40mg, 1x, daily, AM  Jardiance, 10mg, 1x, daily, AM  Metropolis ER, 150mg, 1x, daily, PM  Trazadone, 100mg, 1x, daily, PM  Repatha, 140mg/ml injection every 14 days, stopped  (Entresto) Sacubitril-Valsartan, 97/103mg, 2x, daily, AM/PM  Spironolactone (Aldactone), 25mg, 1x, daily   (Depakote) Divalproex Sodium, 500mg, 3x, daily, (1)AM/(2)PM  Risperiodone, 0.5mg, 2x, daily  Rosuvastatin Calcium, 40mg, 1x, daily  Melatonin, 10mg, 1x, daily, PM  (Flexeril) Cyclobenzaprine , 10mg, as needed",22,32,9,2026-05-14,,15
+7417,follow_up_9_arm_1,0,1,0,0,1,0,1,0,1,0,0,0,0,0,59,0,1,0,0,0,0,0,0,0,0,0,0,0,0,8,Roger Lamberson,,4,1,0,2025-10-27,,0
+7422,follow_up_7_arm_1,2,3,2,2,3,2,3,4,3,3,2,4,4,4,63,1,1,0,0,3,1,4,3,4,3,1,1,0,0,31,Alan Tanaka,,41,22,8,2025-10-08,,17.5
+7436,follow_up_5_arm_1,1,2,1,0,2,0,0,0,0,1,2,1,0,4,45,,,,,,,,,,,,,,,23,Gina Munoz,,14,,7,2025-05-16,,17
+7436,follow_up_6_arm_1,2,2,1,1,1,1,1,0,1,1,1,1,1,1,46,,,,,,,,,,,,,,,28,Gina Munoz,,15,,7,2026-05-19,,20
+7437,follow_up_11_arm_1,1,2,1,1,2,1,2,3,2,1,0,1,1,1,63,4,3,4,4,4,4,4,4,4,4,4,4,4,4,27,Tom Borek,,19,55,10,2026-01-16,,10
+7443,follow_up_6_arm_1,1,1,1,1,1,0,2,2,1,1,1,1,0,1,35,1,2,1,0,2,2,0,0,1,0,0,1,0,0,14,Marc Osborn,,14,10,6,2025-09-12,,
+7445,follow_up_6_arm_1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,73,,,,,,,,,,,,,,,6,Cynthia (Cyndie) Swauger,amoxicillin/500mg/PO/Jun2018/ongoing for knee replacement  estradiol/dryness/nightly/topical-vaginally/1/8/2026 ongoing  Triamcinolone/0.1%/prn/rash/topical/ongoing,0,,3,2026-04-27,,4
+7458,follow_up_3_arm_1,4,3,3,2,4,4,4,3,4,3,1,3,1,4,39,4,4,4,4,4,4,4,4,4,4,1,0,3,3,61,Clancey Mooring ,,43,47,0,2026-04-17,,22.5
+7490,follow_up_5_arm_1,0,4,0,1,4,2,2,2,4,2,0,2,2,2,67,2,3,2,0,2,1,2,2,2,1,3,2,1,0,37,Ellen Khoury ,,27,23,9,2026-05-01,,5
+7518,follow_up_2_arm_1,3,4,2,2,3,2,3,3,4,4,4,4,4,4,34,3,3,3,2,3,4,3,3,3,2,2,4,4,4,8,Elliot Strong,,46,43,3,2026-04-17,,8
+7521,follow_up_3_arm_1,1,1,0,0,0,1,1,2,0,0,0,0,1,3,56,2,2,1,0,1,1,4,4,1,0,2,1,2,4,50,Jose Lopez,,10,25,11,2026-03-20,,1
+7536,follow_up_3_arm_1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,32,,,,,,,,,,,,,,,0,Adam Hunn,,0,,0,2026-05-12,,0
+7541,follow_up_2_arm_1,1,1,1,1,1,0,0,0,1,0,0,1,0,0,60,0,1,0,1,1,0,1,2,1,1,0,0,0,0,24,Maria Rojas,,7,8,1,2026-07-10,,3
+7542,follow_up_3_arm_1,0,1,0,1,1,0,0,0,1,0,0,0,0,1,49,2,2,1,0,1,0,2,1,4,0,1,1,0,3,19,Brad Lynch,"Sertraline, Anxiety, 100mg, qAM, orally, ongoing  Wellbutri, Anxiety, 150mg, BID, orally, ongoing  Metoprolol, HPB, 25mg, BID, orally, ongoing  Klonopin, Anxiety, 0.25mg, BID, orally, ongoing  Fe, Ferratin, 325mg, BID, orally, ongoing  Asc Cid, for Fe, 2000mg, BID, orally, ongoing  Vit D3, Supp, 25mcg, qAM, orally, ongoing",5,18,5,2026-01-21,,0
+7547,follow_up_2_arm_1,0,3,0,0,3,0,0,1,3,1,0,1,0,0,73,1,3,1,0,4,0,2,2,3,2,0,3,3,1,31,Rosa Erb,,12,25,9,2026-04-22,,5
+7548,follow_up_2_arm_1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,73,0,1,0,0,1,0,1,1,1,1,1,1,0,0,52,Debbie (Debra) Leach,"(amlodipine, hypertension, 5mg, morning, daily, orally, 5/22, ongoing)  (donepezil, MCL, 10mg, night, daily, orally, 5/22, ongoing)  (baby aspirin, 1, morning, daily, orally, 5/22, ongoing)  (atorvastatin, 10mg, night, daily, orally, 5/22, ongoing)  (B12, morning, daily, orally, 5/22, ongoing)  (caltrate, bone density, 600D, morning & night, daily, orally, 5/22, ongoing)  tetra benzine, chorea, 25mg, morning, daily, orally, 5/22, no)",0,8,7,2026-04-30,,1
+7549,baseline_arm_1,,,,,,,,,,,,,,,29,,,,,,,,,,,,,,,0,Alejandro Fabian,,,,,,,
+7549,follow_up_1_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+7550,baseline_arm_1,,,,,,,,,,,,,,,21,,,,,,,,,,,,,,,0,Joseph Beck,,,,,,,
+7551,baseline_arm_1,,,,,,,,,,,,,,,44,,,,,,,,,,,,,,,14,Heather Ames,,,,7,,,
+7551,follow_up_1_arm_1,,,,,,,,,,,,,,,47,,,,,,,,,,,,,,,0,Heather Ames,,,,0,,,
+7551,follow_up_2_arm_1,,,,,,,,,,,,,,,48,,,,,,,,,,,,,,,3,Heather Ames,,,,0,,,0
+7551,follow_up_3_arm_1,,,,,,,,,,,,,,,48,,,,,,,,,,,,,,,5,Heather Ames,,,,0,2025-05-30,,2.5
+7551,follow_up_4_arm_1,1,2,0,0,0,1,1,1,0,0,0,0,0,0,49,,,,,,,,,,,,,,,2,Heather Ames ,Armour/thyroid/1grain/AM/PO/started 1yr ago/ongoing,6,,0,2026-06-24,,2.5
+7553,baseline_arm_1,,,,,,,,,,,,,,,31,,,,,,,,,,,,,,,0,Brooklyn Moody,,,,0,,,
+7553,follow_up_1_arm_1,,,,,,,,,,,,,,,32,,,,,,,,,,,,,,,1,Brooklyn Moody,,,,0,,,2
+7554,baseline_arm_1,,,,,,,,,,,,,,,59,,,,,,,,,,,,,,,0,Karen Anderson,,,,,,,
+7555,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Michael Karns,,,,,,,
+7555,follow_up_1_arm_1,,,,,,,,,,,,,,,27,,,,,,,,,,,,,,,0,Michael Karns,,,,0,2024-09-05,,0
+7555,follow_up_2_arm_1,,,,,,,,,,,,,,,28,,,,,,,,,,,,,,,0,Michael Karns ,Propranolol/Tremors/10mg/AM/daily/PO/2019/  ongoing,,,0,2025-08-01,,0
+7556,baseline_arm_1,,,,,,,,,,,,,,,38,,,,,,,,,,,,,,,7,Christopher Dell,,,,2,,,
+7556,follow_up_1_arm_1,,,,,,,,,,,,,,,39,,,,,,,,,,,,,,,6,Christopher Dell,,,,4,,,2
+7556,follow_up_2_arm_1,0,4,0,3,0,0,3,0,0,0,0,0,0,0,41,1,3,2,2,1,3,1,2,0,0,0,3,0,4,5,Christopher Dell,,10,22,2,2026-05-21,,0
+7558,baseline_arm_1,,,,,,,,,,,,,,,23,,,,,,,,,,,,,,,1,Michael Olagbegi,,,,0,,,
+7559,baseline_arm_1,,,,,,,,,,,,,,,45,,,,,,,,,,,,,,,11,Mark Baran,,,,6,2024-01-09,,0
+7559,follow_up_1_arm_1,,,,,,,,,,,,,,,46,,,,,,,,,,,,,,,9,Mark Baran,,,,4,,,0
+7559,follow_up_2_arm_1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,47,,,,,,,,,,,,,,,12,Mark Baran,,1,,4,2026-01-28,,0
+7561,baseline_arm_1,,,,,,,,,,,,,,,41,,,,,,,,,,,,,,,1,Chris Anderson,,,,0,2024-01-23,,
+7561,follow_up_1_arm_1,,,,,,,,,,,,,,,42,,,,,,,,,,,,,,,0,Christopher Anderson,,,,0,2025-07-17,,0
+7562,baseline_arm_1,,,,,,,,,,,,,,,60,,,,,,,,,,,,,,,24,Jack (John) Staub,,,,10,,,
+7562,follow_up_1_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Jack (John) Staub,,,,,,,6
+7562,follow_up_2_arm_1,,,,,,,,,,,,,,,61,,,,,,,,,,,,,,,27,Jack (John) Staub,,,,12,,,
+7563,baseline_arm_1,,,,,,,,,,,,,,,50,,,,,,,,,,,,,,,6,Benjamin Webman,,,,3,,,
+7564,baseline_arm_1,,,,,,,,,,,,,,,29,,,,,,,,,,,,,,,0,Rosy Khoury,,,,0,,,
+7564,follow_up_1_arm_1,,,,,,,,,,,,,,,30,,,,,,,,,,,,,,,0,Rosy Khoury,,,,0,2025-04-18,,
+7564,follow_up_2_arm_1,,,,,,,,,,,,,,,31,,,,,,,,,,,,,,,0,Rosy Khoury,"nortriptyline, headaches, 25 mg, night, once a day, oral, feb 26 start, ongoing",,,0,2026-05-01,,
+7565,baseline_arm_1,,,,,,,,,,,,,,,62,,,,,,,,,,,,,,,1,Bruce Hemmerling,,,,0,,,
+7565,follow_up_1_arm_1,,,,,,,,,,,,,,,63,,,,,,,,,,,,,,,0,Bruce Hemmerling,,,,0,2025-04-22,,
+7565,follow_up_2_arm_1,,,,,,,,,,,,,,,64,,,,,,,,,,,,,,,0,Bruce Hemmerling,"(eliquis, 5mg, 1 pill, 2x, orally, 1/2026, yes)  (enalapril, 10mg, 1 pill, 1x, orally, 1/2015, yes)  (metoprolol, 50mg, 1 pill, 1x, orally, 1/2015, yes)  (atvortstatin, 10mg, 1 pill, 1x, orally, 1/2015, yes)  (amiodarone, 200mg, 1 pill, 1x, orally, 1/2026, yes)",,,0,2026-05-05,,
+7566,baseline_arm_1,,,,,,,,,,,,,,,23,,,,,,,,,,,,,,,0,Shelby Cossey,,,,0,,,
+7566,follow_up_1_arm_1,,,,,,,,,,,,,,,25,,,,,,,,,,,,,,,0,Shelby Cossey,,,,0,2026-01-26,,
+7568,baseline_arm_1,,,,,,,,,,,,,,,44,,,,,,,,,,,,,,,35,Elenore Anguino,,,,7,2024-02-09,,
+7568,follow_up_1_arm_1,,,,,,,,,,,,,,,46,,,,,,,,,,,,,,,35,Elenore Anguino,,,,9,2025-04-25,,0
+7568,follow_up_2_arm_1,0,0,0,0,1,2,2,0,0,0,0,0,0,0,47,,,,,,,,,,,,,,,45,Elenore Anguiano,,5,,9,2026-05-21,,0
+7569,baseline_arm_1,,,,,,,,,,,,,,,69,,,,,,,,,,,,,,,43,Prudence Nelson,,,,4,2024-09-20,,
+7569,follow_up_1_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Prudence Nelson,,,,,,,
+7569,follow_up_2_arm_1,,,,,,,,,,,,,,,71,,,,,,,,,,,,,,,43,Prudence Nelson,,,,3,2025-09-12,,
+7570,baseline_arm_1,,,,,,,,,,,,,,,30,,,,,,,,,,,,,,,2,Max Bliss,,,,,,,0
+7571,baseline_arm_1,,,,,,,,,,,,,,,27,,,,,,,,,,,,,,,0,Dillon Saint-Onge,,,,0,,,
+7572,baseline_arm_1,,,,,,,,,,,,,,,22,,,,,,,,,,,,,,,0,Cami Hoffman,,,,0,,,
+7572,follow_up_1_arm_1,,,,,,,,,,,,,,,23,,,,,,,,,,,,,,,0,Cami Hoffman,,,,0,2025-04-28,,
+7572,follow_up_2_arm_1,,,,,,,,,,,,,,,24,,,,,,,,,,,,,,,0,Cami Hoffman,,,,0,2026-05-20,,
+7573,baseline_arm_1,,,,,,,,,,,,,,,27,,,,,,,,,,,,,,,0,Nabil Khoury,,,,0,,,2
+7573,follow_up_1_arm_1,,,,,,,,,,,,,,,28,,,,,,,,,,,,,,,0,Nabil Khoury,,,,0,2025-06-11,,0
+7574,baseline_arm_1,,,,,,,,,,,,,,,28,,,,,,,,,,,,,,,2,Blade Hall,,,,0,,,2
+7575,baseline_arm_1,,,,,,,,,,,,,,,31,,,,,,,,,,,,,,,5,Aaron Agapay,,,,0,,,1
+7575,follow_up_1_arm_1,,,,,,,,,,,,,,,32,,,,,,,,,,,,,,,5,Aaron Agapay,,,,0,2025-10-17,,
+7576,baseline_arm_1,,,,,,,,,,,,,,,32,,,,,,,,,,,,,,,3,Alex Valladolid,,,,,,,
+7577,baseline_arm_1,,,,,,,,,,,,,,,44,,,,,,,,,,,,,,,48,Deirdre Crockett,,,,9,,,
+7578,baseline_arm_1,,,,,,,,,,,,,,,53,,,,,,,,,,,,,,,17,Raina Teichmer,,,,8,2025-08-08,,
+7578,follow_up_1_arm_1,2,2,2,0,1,0,1,0,0,1,1,0,0,0,54,,,,,,,,,,,,,,,20,Raina Teichmer,,10,,8,2025-05-22,,14.5
+7578,follow_up_2_arm_1,1,4,1,1,1,4,1,0,2,2,0,0,4,3,55,3,2,1,2,1,1,1,2,0,1,2,2,3,3,21,Raina Teichmer,,24,24,7,2026-06-05,,6.5
+7581,baseline_arm_1,,,,,,,,,,,,,,,77,,,,,,,,,,,,,,,25,Mark Gill,,,,,,,
+7582,baseline_arm_1,,,,,,,,,,,,,,,52,,,,,,,,,,,,,,,76,My Linh Hoang,,,,,,,
+7609,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+7624,baseline_arm_1,,,,,,,,,,,,,,,25,,,,,,,,,,,,,,,0,Meera Purohit,,,,,,,
+7625,baseline_arm_1,,,,,,,,,,,,,,,30,,,,,,,,,,,,,,,3,Nicholas (Nick) Mack-Sawyer,,,,0,,,0
+7625,follow_up_1_arm_1,,,,,,,,,,,,,,,31,,,,,,,,,,,,,,,0,Nicholas (Nick) Mack-Sawyer,Adderall/ADHD/5mg/AM & PM/2x?daily/PO/ongoing,,,0,2025-10-06,,0
+7626,baseline_arm_1,,,,,,,,,,,,,,,29,,,,,,,,,,,,,,,0,Tyler John Vretenar,,,,,,,
+7627,baseline_arm_1,,,,,,,,,,,,,,,82,,,,,,,,,,,,,,,55,Judith Moore,,,,,2024-08-22,,6
+7628,baseline_arm_1,,,,,,,,,,,,,,,43,,,,,,,,,,,,,,,0,William Mccullough,,,,0,2024-10-24,,
+7628,follow_up_1_arm_1,,,,,,,,,,,,,,,44,,,,,,,,,,,,,,,0,William Mccullough,,,,0,2025-11-06,,0
+7629,baseline_arm_1,,,,,,,,,,,,,,,39,,,,,,,,,,,,,,,15,Katie Harlan,,,,4,2024-10-29,,
+7630,baseline_arm_1,,,,,,,,,,,,,,,28,,,,,,,,,,,,,,,1,Letizia Mariani,,,,0,,,0
+7631,baseline_arm_1,,,,,,,,,,,,,,,25,,,,,,,,,,,,,,,0,Rachael Miller,,,,0,2024-11-13,,0
+7632,baseline_arm_1,,,,,,,,,,,,,,,47,,,,,,,,,,,,,,,3,Flora Gutierrez,,,,0,2024-11-22,,
+7632,follow_up_1_arm_1,,,,,,,,,,,,,,,48,,,,,,,,,,,,,,,2,Flora Gutierrez,,,,0,2025-10-14,,
+7633,baseline_arm_1,,,,,,,,,,,,,,,38,,,,,,,,,,,,,,,42,Francine Arend,,,,11,2024-11-25,,19
+7633,follow_up_1_arm_1,4,3,3,2,2,2,3,3,2,0,1,0,1,0,40,3,3,3,2,3,3,3,2,2,1,1,0,0,0,51,Francine Arend,"Zoloft, depression, morning and night, everyday, orally, ongoing    Austedo, chorea, morning and night, everyday, orally, ongoing    Mirtazapine, sleep, night, everyday, orally, ongoing    Olzapine, anger, morning and night, everyday, orally, ongoing    Depakote, botavious, morning and night, everyday, orally, ongoing",26,26,15,2026-03-06,,5
+7634,baseline_arm_1,,,,,,,,,,,,,,,29,,,,,,,,,,,,,,,32,Mitchell Crowley,,,,,,,5
+7634,follow_up_1_arm_1,,,,,,,,,,,,,,,30,,,,,,,,,,,,,,,,Mitchell Crowley ,adderall/ADHD/2xday/daily  Austedo/HD/2xday/daily,,,,2026-02-20,,
+7635,baseline_arm_1,,,,,,,,,,,,,,,38,,,,,,,,,,,,,,,17,Priyanka Guduri,,,,4,2024-12-04,,11
+7635,follow_up_1_arm_1,,,,,,,,,,,,,,,,2,3,2,1,1,1,0,1,2,0,0,0,0,2,,Priyanka Guduri,,,15,,,,
+7636,baseline_arm_1,,,,,,,,,,,,,,,31,,,,,,,,,,,,,,,0,Carina Erb,,,,0,2024-12-09,,
+7636,follow_up_1_arm_1,,,,,,,,,,,,,,,32,,,,,,,,,,,,,,,1,Carina Erb ,,,,0,2026-03-17,,0
+7637,baseline_arm_1,,,,,,,,,,,,,,,31,,,,,,,,,,,,,,,26,Armando de la Cruz,,,,2,2024-12-13,,6
+7638,baseline_arm_1,,,,,,,,,,,,,,,21,,,,,,,,,,,,,,,0,Tiffany Glover,,,,,,,
+7639,baseline_arm_1,,,,,,,,,,,,,,,53,,,,,,,,,,,,,,,24,Christine Pankey,,,,6,,,
+7639,follow_up_1_arm_1,,,,,,,,,,,,,,,54,,,,,,,,,,,,,,,12,Christine Pankey,,,,3,,,13
+7640,baseline_arm_1,,,,,,,,,,,,,,,20,,,,,,,,,,,,,,,0,Leo Runyon,,,,,2025-01-16,,0
+7641,baseline_arm_1,,,,,,,,,,,,,,,29,,,,,,,,,,,,,,,0,Taylor Shaffer,,,,0,,,7
+7641,follow_up_1_arm_1,,,,,,,,,,,,,,,30,,,,,,,,,,,,,,,0,Taylor Shaffer ,Lexapro/AM/daily/PO/06/2020/ended 2022,,,0,2026-03-12,,
+7642,baseline_arm_1,,,,,,,,,,,,,,,34,,,,,,,,,,,,,,,0,Erin O'Neill,,,,0,2025-01-22,,
+7642,follow_up_1_arm_1,,,,,,,,,,,,,,,35,,,,,,,,,,,,,,,0,Erin O'Neill,"(Levothyroxine, Hypothyroidism, q.d, 25 micrograms, p.o, ongoing)  (Trazodone, sleep, q.d, 75 mg, p.o, 2025, ongoing)  (Viibryd, depression, q.d, 20 mg, p,o, ongoing)  (Colace, Constipation, q.d, 100 mg, p.o, ongoing)  (Magnesium Citrate, constipation, q.d, 125 mg, p.o, ongoing)  (Botox, migraines, every 3rd month, i.m, 2022/ongoing)  (Vitamin D3, Low levels of vitamin D3, q.d, 4000 IU, p.o, ongoing)",,,0,2026-03-02,,3
+7643,baseline_arm_1,,,,,,,,,,,,,,,20,,,,,,,,,,,,,,,0,Tanner Dozier,,,,0,,,
+7643,follow_up_1_arm_1,,,,,,,,,,,,,,,21,,,,,,,,,,,,,,,0,Tanner Dozier ,Ritalin/ADHD/36mg/1/AM/PO/Jan 2026/ongoing,,,0,2026-02-26,,
+7644,baseline_arm_1,,,,,,,,,,,,,,,52,,,,,,,,,,,,,,,42,Marcie Yarmon,,,,6,2025-01-29,,5
+7645,baseline_arm_1,,,,,,,,,,,,,,,37,,,,,,,,,,,,,,,34,Jazmin Guzman,,,,9,2025-02-21,,8
+7645,follow_up_1_arm_1,,,,,,,,,,,,,,,37,,,,,,,,,,,,,,,35,Jazmin Guzman,,,,10,2025-02-21,,
+7645,follow_up_2_arm_1,,,,,,,,,,,,,,,38,,,,,,,,,,,,,,,56,Jazmin Guzman ,,,,18,2026-01-16,,31
+7646,baseline_arm_1,,,,,,,,,,,,,,,64,,,,,,,,,,,,,,,24,Stephen Hooper,,,,6,2025-02-21,,
+7647,baseline_arm_1,,,,,,,,,,,,,,,26,,,,,,,,,,,,,,,44,Marcos Martinez,,,,2,,,
+7648,baseline_arm_1,,,,,,,,,,,,,,,27,,,,,,,,,,,,,,,0,Mackenzie Taylor Feldman,,,,0,2025-03-05,,21
+7648,follow_up_1_arm_1,2,3,3,1,3,4,4,4,3,1,2,3,3,4,28,,,,,,,,,,,,,,,2,Mackenzie Taylor Feldman,,40,,0,2026-01-27,,11
+7648,follow_up_2_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+7649,baseline_arm_1,,,,,,,,,,,,,,,39,,,,,,,,,,,,,,,1,Mark Rogers,,,,0,2025-03-18,,
+7650,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,Emily Reyes,,,,0,,,
+7650,follow_up_1_arm_1,,,,,,,,,,,,,,,31,,,,,,,,,,,,,,,0,Emily Reyes ,,,,0,2026-03-23,,
+7651,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Drew Butler,,,,,,,
+7652,baseline_arm_1,,,,,,,,,,,,,,,53,,,,,,,,,,,,,,,8,Diane Gilsdorf,,,,4,2025-03-31,,
+7653,baseline_arm_1,,,,,,,,,,,,,,,59,,,,,,,,,,,,,,,24,Thomas Stewart Cole (Tom Cole),,,,7,2025-04-04,,13
+7653,follow_up_1_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+7654,baseline_arm_1,,,,,,,,,,,,,,,26,,,,,,,,,,,,,,,,Luiza Furquim,,,,,2025-04-08,,
+7655,baseline_arm_1,,,,,,,,,,,,,,,30,,,,,,,,,,,,,,,,Maksim Dolmat,,,,,2025-04-10,,
+7656,baseline_arm_1,,,,,,,,,,,,,,,56,,,,,,,,,,,,,,,16,Jeff Gavazza,,,,11,2025-04-03,,
+7656,follow_up_1_arm_1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,57,,,,,,,,,,,,,,,11,Jeff Gavazza,ingrezza/40mg/daily/1/AM/PO/ongoing,0,,4,2026-03-05,,0
+7657,baseline_arm_1,,,,,,,,,,,,,,,32,,,,,,,,,,,,,,,,Julia Lemes,venlafaxine - depression- 150mg/ morning/po/daily/2017-ongoing    Levothyroxine-hypothyroid-75mg/morning/po/daily/2018-ongoing,,,,2025-04-18,,
+7658,baseline_arm_1,,,,,,,,,,,,,,,75,,,,,,,,,,,,,,,21,Linda Sinclair,,,,4,2025-05-05,,
+7658,follow_up_1_arm_1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,76,0,2,2,0,3,2,2,2,2,1,1,3,3,2,22,Linda Sinclair ,"metoprolol, blood pressure, 50 mg, night, 1 daily, ongoing",0,25,4,2011-05-11,,12
+7659,baseline_arm_1,,,,,,,,,,,,,,,26,,,,,,,,,,,,,,,0,Kamron Kimball,,,,0,2025-05-06,,0
+7659,follow_up_1_arm_1,,,,,,,,,,,,,,,28,,,,,,,,,,,,,,,0,Kamron Kimball ,"Finasteride (hairloss, 1 mg every night, orally taken, started in march, ongoing)  Lamotrigine (anxiety, 200 mg, every night, orally taken, started 3/1/25, ongoing)  (Lamictal, mood swing, 150 mg, q.d, p.o, ongoing)  (vraylar, depression, 100 mg, q.d, p.o, ongoing)",,,0,2026-06-17,,
+7660,baseline_arm_1,,,,,,,,,,,,,,,30,,,,,,,,,,,,,,,6,Chloe Hees,,,,0,2025-05-14,,2
+7661,baseline_arm_1,,,,,,,,,,,,,,,29,,,,,,,,,,,,,,,0,Cambria Herrera,,,,,2025-02-03,,
+7662,baseline_arm_1,3,3,3,3,2,2,2,3,2,3,3,3,3,2,44,,,,,,,,,,,,,,,32,Jeremy Hitchens ,"Mirtazapine: depression, 15mg, q.d., p.o. 2015/ongoing  Tamsulosin: Benign Prostatic Hyperplasia, 0.4mg, q.d, p.o., 2025/ ongoing   Venlafaxine HCI: Major Depression Disorder: 225mg, q.d., p.o., 2025/ongoing",37,,8,2025-05-16,,
+7662,follow_up_1_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Jeremy Hitchens ,,,,,2026-05-15,,
+7663,baseline_arm_1,,,,,,,,,,,,,,,38,,,,,,,,,,,,,,,2,Jeanette Kirby,,,,0,2025-06-10,,0
+7664,baseline_arm_1,,,,,,,,,,,,,,,27,,,,,,,,,,,,,,,0,Alix Eliante ,Cimbalta-chronic pain/5mg/AM/daily/PO- Feb 23-June 23  Adderall-ADHD/10mg/AM/daily/PO-2021-2022,,,0,2025-06-10,,0
+7665,baseline_arm_1,,,,,,,,,,,,,,,26,,,,,,,,,,,,,,,2,Nakeyah Moore,,,,0,2025-06-12,,0
+7666,baseline_arm_1,,,,,,,,,,,,,,,49,,,,,,,,,,,,,,,33,Chad Talley,Ingrezza 40mg QD,,,6,2025-06-13,,2
+7666,follow_up_1_arm_1,3,4,4,2,3,0,3,3,3,2,0,3,0,4,49,3,4,4,1,3,0,2,0,0,0,0,3,0,4,33,Chad Talley ,"(Ingrezza, Chorea, 40mg, QD, PO, 30 July 2024/ Ongoing)  (Ibuprofen, Pain, 200mg, QD, PO, 18 Feb 2025/ ongoing)",34,24,6,2026-03-20,,3
+7667,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Elizabeth Hamby,,,,,,,
+7667,follow_up_1_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Elizabeth Hamby,,,,,,,
+7668,baseline_arm_1,,,,,,,,,,,,,,,47,,,,,,,,,,,,,,,18,Jacob Wheatley,,,,7,2025-06-17,,5
+7668,follow_up_1_arm_1,,,,,,,,,,,,,,,48,2,3,1,1,2,3,2,3,4,2,0,2,2,2,19,Jacob Wheatley,,,29,5,2026-07-14,,12
+7669,baseline_arm_1,,,,,,,,,,,,,,,32,,,,,,,,,,,,,,,0,Emily Sexton,,,,0,2025-07-07,,0
+7670,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,Michael Skipworth,,,,,2025-03-19,,
+7671,baseline_arm_1,,,,,,,,,,,,,,,41,,,,,,,,,,,,,,,40,Jennifer Rose,,,,4,2025-07-10,,5
+7671,follow_up_1_arm_1,,,,,,,,,,,,,,,42,,,,,,,,,,,,,,,47,,"(Depakote, seizures, 500 mg, 2 daily, p.o, 21 Jun 2024/ongoing)  (quetiapine, modd swings, 100 mg, 3 times a day, p.o, 23 August 2024, ongoing)   (Docusate, constipation, 25 mg, q.d, po, 20 Sep 2024/ongoing)  (Toprol XL, blood pressure, 25 mg, q.d, p.o, 20 Sep 2024/ongoing)  (Risperadal, mood swing, 4 mg, q.d, po, 24 Jul 2024)",,,11,2026-06-12,,
+7672,baseline_arm_1,,,,,,,,,,,,,,,64,,,,,,,,,,,,,,,,Rosemarie Agapay,,,,,2025-07-15,,5
+7672,follow_up_1_arm_1,1,1,1,0,1,2,0,0,1,1,0,0,0,0,65,1,1,1,1,1,2,2,2,1,1,0,1,0,0,33,Rosemarie Agapay,,8,14,6,2025-10-17,,
+7673,baseline_arm_1,,,,,,,,,,,,,,,31,,,,,,,,,,,,,,,0,Miguel Vasquez,,,,,2025-07-15,,0
+7674,baseline_arm_1,,,,,,,,,,,,,,,19,,,,,,,,,,,,,,,0,Anna Oneto ,"(Zoloft, depression, 50 mg, qd, p.o., 2018/ongoing)  (Pfizer Covid Vaccine, as needed, i.m.,  16 April, 2021/ 16 April, 2021)  (Pfizer Covid Vaccine, as needed, i.m., 15 May, 2021/ 15 May 2021)  (Spironolactone, acne, 10mg, q.d., p.o., 2020/ ongoing)  (Nexplanon, Birth Control, s.c., 2020/ ongoing)  (Pfizer COVID Vaccine, as needed, i.m., 1 Feb 2022/ 1 Feb 2022)",,,0,2017-12-19,,
+7674,follow_up_1_arm_1,,,,,,,,,,,,,,,23,,,,,,,,,,,,,,,2,Anna Oneto,"(zoloft, depression, 50 mg, q.d, p.o, 2018/ ongoing)  (Pfizer COVID Vaccine, as needed, i.m, 15 May 2021/ 15 May 2021)  (spironolactone, acne, 10 mg, q.d, p.o, 2018/ ongoing)  (Nexplanon, birth control, s.c, 2020/ ongoing)  (Pfizer COVID Vaccine, as needed, i.m, 01 Feb 2022/ 01 Feb 2022)",,,0,2021-10-15,,
+7674,follow_up_2_arm_1,,,,,,,,,,,,,,,24,,,,,,,,,,,,,,,2,Anna Oneto,"(zoloft, depression, 50 mg, q.d, p.o, 2018/ ongoing)  (Pfizer COVID Vaccine, as needed, i.m, 15 May 2021/ 15 May 2021)  (spironolactone, acne, 10 mg, q.d, p.o, 2018/ ongoing)  (Nexplanon, birth control, s.c, 2022/ongoing)  (Pfizer COVID Vaccine, as needed, i.m, 01 Feb 2022/01 Feb 2022)",,,2,2023-01-23,,
+7674,follow_up_3_arm_1,,,,,,,,,,,,,,,26,,,,,,,,,,,,,,,0,Anna Oneto,"(zoloft, depression, 50 mg, q.d, p.o, 2018?ongoing)  (Pfizer COVID Vaccine, as needed, i.m, 15 May 2021/ 15 May 2021)  (spironolactone, acne, 10mg, q.d, p.o, 2018/ongoing)  (Nexplanon, birth control, s.c, 2020/ ongoing)  (Pfizer COVID Vaccine, as needed, i.m, 01 Feb 2022/ 1 Feb 2022)",,,0,2025-07-16,,0
+7674,follow_up_4_arm_1,,,,,,,,,,,,,,,27,,,,,,,,,,,,,,,0,Anna Oneto ,,,,0,2026-02-10,,0
+7675,baseline_arm_1,,,,,,,,,,,,,,,30,,,,,,,,,,,,,,,0,Eliza Sweet,,,,0,2025-07-31,,0
+7676,baseline_arm_1,,,,,,,,,,,,,,,54,,,,,,,,,,,,,,,0,Sandra Rostirolla ,Xanax/sleep/0.5mg/night/1xmonth/PO/2019/  ongoing  Progesterone/HRT/200mg/night/1xdaily/PO/July 2025/ongoing  Estradiol/HRT/0.025mg/night/2xwk/patch/July 2025/ongoing  Imvexxy/HRT/4mcg/night/2xwk/vaginal/July 2025/ongoing,,,0,2025-08-04,,3
+7677,baseline_arm_1,,,,,,,,,,,,,,,40,,,,,,,,,,,,,,,2,Earl Agapay,Lisinopril 40mg QD (Hypertension); Atorvastatin 80mg QD (Obesity),,,0,2024-11-15,,
+7677,follow_up_1_arm_1,,,,,,,,,,,,,,,41,,,,,,,,,,,,,,,0,Earl Agapay,,,,0,2025-12-16,,0
+7678,baseline_arm_1,,,,,,,,,,,,,,,29,,,,,,,,,,,,,,,0,Ashlynn Montez,,,,0,2025-08-12,,3
+7679,baseline_arm_1,,,,,,,,,,,,,,,29,,,,,,,,,,,,,,,1,Shawna R. Carper ,Gabapentin/150mg/AM/EVE/BID/as needed/PO/Jan 2025/ongoing  Wellbutrin/200mg/AM/daily/PO/Jan 2025/ongoing  Effexor/75mg/AM/daily/PO/Jan 2025/ongoing,,,0,2025-08-18,,1
+7680,baseline_arm_1,,,,,,,,,,,,,,,61,,,,,,,,,,,,,,,0,Bryan Kos ,,,,0,2025-08-21,,0
+7681,baseline_arm_1,,,,,,,,,,,,,,,31,,,,,,,,,,,,,,,0,Cynamon Weston ,Singular/asthma/10mg/daily/1xday/PO/2022/ongoing,,,0,2025-08-29,,4
+7682,baseline_arm_1,,,,,,,,,,,,,,,37,,,,,,,,,,,,,,,0,Matt Fort ,,,,0,2025-08-29,,0
+7683,baseline_arm_1,,,,,,,,,,,,,,,46,,,,,,,,,,,,,,,0,Daniel Muilenburg,,,,0,2025-09-09,,0
+7684,baseline_arm_1,,,,,,,,,,,,,,,24,,,,,,,,,,,,,,,0,Marissa Larkin ,N/A,,,0,2025-09-11,,0
+7685,baseline_arm_1,,,,,,,,,,,,,,,39,,,,,,,,,,,,,,,0,Dalton Walker ,N/A,,,0,2025-09-11,,0
+7686,baseline_arm_1,,,,,,,,,,,,,,,27,,,,,,,,,,,,,,,0,Matthew Levy ,zoloft/anxiety/100mg/AM/daily/PO/2023/ongoing,,,,2025-10-01,,0
+7687,baseline_arm_1,,,,,,,,,,,,,,,31,,,,,,,,,,,,,,,0,Fanny Zhou,,,,,2025-10-03,,2.5
+7688,baseline_arm_1,1,1,0,0,2,0,0,0,0,0,0,0,0,0,39,0,2,1,0,4,3,0,2,1,0,1,3,0,1,22,Meredith Smith,"Zolpidem, Insomnia, 5 mg, evening, daily, orally, 2009, ongoing    Devenlafaxine, 100 mg, morning, daily, orally, 2024, ongoing",4,18,7,2025-10-09,,8
+7689,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,Brennan Tait,,,,0,2025-10-15,,0
+7690,baseline_arm_1,,,,,,,,,,,,,,,62,,,,,,,,,,,,,,,1,Karin Olson,,,,0,2025-10-15,,0
+7691,baseline_arm_1,,,,,,,,,,,,,,,72,,,,,,,,,,,,,,,22,Patricia Raley ,ativan/anxiety/0.5mg/tab/prn/po/ongoing  xanax/panic attacks/0.25mg/night/prn/po/ongoing,,,0,2025-10-17,,
+7692,baseline_arm_1,,,,,,,,,,,,,,,25,,,,,,,,,,,,,,,0,Anna Salvestrin,"Celexa, anxiety, 10mg, night, daily, orally, 2019, ongoing    Hydroxyzine, Panic, 20 mg, PRN, PRN, orally, 2019, yes",,,0,2025-10-20,,0
+7693,baseline_arm_1,,,,,,,,,,,,,,,23,,,,,,,,,,,,,,,0,Michelle Kim Le,,,,0,2025-10-23,,0
+7694,baseline_arm_1,,,,,,,,,,,,,,,22,,,,,,,,,,,,,,,0,Jordan Peterson,"Memantine, Migraine, 10mg, q.d. , orally, 2023, yes  Nurtec, Migraine, 75mg, q.o.d , orally, 2024, yes   Lexapro, Depression, 10mg, q.d. , orally, 2021, yes",,,0,2025-10-27,,0
+7695,baseline_arm_1,,,,,,,,,,,,,,,49,,,,,,,,,,,,,,,0,Kelsey Moon ,citalopram/depression/PM/daily/PO/ongoing  wellbutrin/depression/AM/daily/PO/ongoing,,,0,2025-10-28,,0
+7696,baseline_arm_1,,,,,,,,,,,,,,,77,,,,,,,,,,,,,,,0,James Swift ,terazosin/urinary/2mg/1/nightly/PO/Oct2015/ongoing  atorvastatin/cholesterol/40mg/1/nightly/PO/Oct2015/ongoing,,,0,2025-10-28,,0
+7697,baseline_arm_1,,,,,,,,,,,,,,,68,,,,,,,,,,,,,,,0,Maria Bongiovanni,"Lisinopril (10mg orally) 1x/day everyday for high blood pressure (2 years, ongoing)    Crestor (20mg orally) 1x/day everyday for cholesterol (4 years, ongoing)    Metformin (2000mg orally) 4x/day everyday for stroke (2 years, ongoing)    Aspirin (81mg orally) 1x/day everyday for stroke (2 years, ongoing)    Retatrutide (20mg injection) 1x/week for weight loss (June 2024, ongoing)",,,0,2025-10-29,,0
+7698,baseline_arm_1,,,,,,,,,,,,,,,62,,,,,,,,,,,,,,,0,Paula Smith ,,,,0,2025-10-29,,0
+7699,baseline_arm_1,,,,,,,,,,,,,,,24,,,,,,,,,,,,,,,0,Ivan Lagunas ,,,,0,2025-10-30,,2
+7700,baseline_arm_1,,,,,,,,,,,,,,,25,,,,,,,,,,,,,,,0,Lauren Rodgers,"Nexplanon, birth control, implant, subcutaneous, 2019, ongoing  Spironolactone, acne, 50mg/ day, 50mg - morning, oral, 2024, ongoing   Tretinoin, acne, x3/ week, topical, 2025, ongoing  Ibuprofen, pain, <800mg, PRN, oral, 2019, ongoing",,,0,2025-10-30,,0
+7701,baseline_arm_1,,,,,,,,,,,,,,,54,,,,,,,,,,,,,,,0,Ronise Zenon,"Lisinopril-HCT for hypertension  - 25ng/12.5mg orally   - morning, daily  - 2006, ongonig    Metoprolol for hypertension  - 25mg orally  - morning & night, daily  - 2018?, ongoing    Bupropion for depression  - 450mg orally  - morning, daily  - ongoing    Estradiol for menopause  - .075mg by skin  - morning, daily  - 6/25, ongoing    Progesterone for menopause  - 100mg orally  - morning, daily  - 6/25, ongoing",,,0,2025-11-04,,0
+7702,baseline_arm_1,,,,,,,,,,,,,,,44,,,,,,,,,,,,,,,0,Anna Wilson (Smith),Prozac for anxiety  - 20mg  - 1/day  - orally  - 2011-2025,,,0,2025-11-05,,0
+7703,baseline_arm_1,,,,,,,,,,,,,,,34,,,,,,,,,,,,,,,0,Samantha Drumb,,,,0,2025-11-05,,0
+7704,baseline_arm_1,,,,,,,,,,,,,,,30,,,,,,,,,,,,,,,0,Ashlie Pankonin,"Sertraline 50mg orally in the morning (daily since 1/2023; ongoing)    Mirena IUD - 1 device 52 mg (once every 6 yrs since 10/2017; ongoing)    ADD'L SUPPLY  Momentous collagen (supplement): 1 scoop orally, daily in the evening since 5/2023; ongoing    Momentous creatine (supplement): 1 scoop orally, daily in the evening since 5/2023; ongoing",,,0,2025-11-06,,0
+7705,baseline_arm_1,,,,,,,,,,,,,,,35,,,,,,,,,,,,,,,0,Chudan Li,,,,0,2025-11-07,0,1
+7706,baseline_arm_1,,,,,,,,,,,,,,,51,,,,,,,,,,,,,,,0,Mary Heald,"Lyrica, anxiety, 50 mg, morning/night,  2x, orally, 10/01/2025 - ongoing",,,0,2025-11-07,0,0
+7707,baseline_arm_1,,,,,,,,,,,,,,,22,,,,,,,,,,,,,,,0,Samantha Parra,,,,0,2025-11-10,,0
+7708,baseline_arm_1,,,,,,,,,,,,,,,22,,,,,,,,,,,,,,,0,Katelyn Chen,microgestin/birth control/1.5mg/eve/daily/PO/2022/ongoing,,,0,2025-11-13,,0
+7709,baseline_arm_1,,,,,,,,,,,,,,,28,,,,,,,,,,,,,,,0,Nathali Parise Taufer,spironolactone/acne/100mg/daily/PO/2022/ongoing,,,0,2025-11-13,,0
+7710,baseline_arm_1,1,1,1,2,2,2,3,1,2,2,2,2,1,2,57,3,2,1,1,3,0,3,1,2,1,0,1,0,4,38,Anthony Peevy,,24,22,10,2025-11-17,,9
+7711,baseline_arm_1,,,,,,,,,,,,,,,56,,,,,,,,,,,,,,,0,Stephen Engleman,Levothyroxine; 50mcg; QD; Oral; 1998; ongoing  Ajovy; 225mg; Qmonth; injection; 2019; ongoing  Cetirizine; 10mg QD; Oral:2017; ongoing  Azelastine; 137 mcg/s; 8; QD; Nasal; 2017; ongoing,,,0,2025-11-17,,1
+7712,baseline_arm_1,,,,,,,,,,,,,,,30,,,,,,,,,,,,,,,0,Hannah Aksamit,"Morning, daily, orally, 2009, ongoing    Morning, daily, nasal inhale, 2009, ongoing    (no drug names provided)",,,0,2025-11-21,,0
+7713,baseline_arm_1,,,,,,,,,,,,,,,26,,,,,,,,,,,,,,,1,Emily Stehly ,,,,0,2025-11-21,,0
+7714,baseline_arm_1,,,,,,,,,,,,,,,22,,,,,,,,,,,,,,,0,Juri Dojun,,,,0,2025-12-02,,0
+7715,baseline_arm_1,,,,,,,,,,,,,,,31,,,,,,,,,,,,,,,0,Kirsten Klein ,Eluryng/contraceptive/.12mg/IUD/2016/ongoing  Zyrtec/allergies/10mg/daily/PO/2005/ongoing,,,0,2025-12-03,,3
+7716,baseline_arm_1,,,,,,,,,,,,,,,40,,,,,,,,,,,,,,,0,Caitlin Cassidy ,,,,0,2025-12-09,,0
+7717,baseline_arm_1,,,,,,,,,,,,,,,55,,,,,,,,,,,,,,,8,Heather Lamberson,"Citalopram, anxiety, 20mg, qd, p.o, Nov 2021/ ongoing   Wellbutrin, depression,  450mg, qd, p.o, Nov 2021/ ongoing   Adderall ER, depression, 10mg, qd, p.o, July 2023/ ongoing   Flonase, allergies, PRN, nasal, 2024/ ongoing   Zyrtec, allergies, 10mg, PRN, p.o, ongoing   Temazepan, insomnia, 15mg, PRN, p.o, 2022/ ongoing   Ativan, anxiety, PRN, p.o, Nov 2021/ not ongoing",,,0,2025-12-10,,6
+7718,baseline_arm_1,1,1,1,0,2,0,3,3,2,0,0,0,0,3,66,4,3,2,0,2,0,3,2,4,3,0,4,3,4,44,Rosa Maria Orozco,risperidone/depression/0.5mg/am/pm/daily/PO/ongoing  citralopram/depression/20mg/AM/daily/PO/ongoing  levothyroxine/thyroid/88mcg/AM/daily/PO/ongoing,16,34,6,2025-12-17,,7
+7719,baseline_arm_1,,,,,,,,,,,,,,,37,,,,,,,,,,,,,,,0,Trevor Lukenon,,,,0,2025-12-18,,0
+7720,baseline_arm_1,,,,,,,,,,,,,,,33,,,,,,,,,,,,,,,0,Andrew Taylor ,"Tylenol, Headache, 1000mg, Morning, 1x, Oral, Unknown, Yes",,,0,2025-01-05,,1
+7721,baseline_arm_1,,,,,,,,,,,,,,,22,,,,,,,,,,,,,,,0,Makena Glaze,,,,0,2026-01-13,,0
+7722,baseline_arm_1,,,,,,,,,,,,,,,28,,,,,,,,,,,,,,,0,Cindy Chwa ,Lexapro/anxiety/5mg/AM/daily/PO/1/1/20/ongoing,,,0,2026-01-14,,
+7723,baseline_arm_1,4,4,4,3,4,1,3,4,4,2,3,4,0,4,68,,,,,,,,,,,,,,,48,Wanda Curtis,"austedo xr 24 mg QD, cogentin 1mg qd, gabapentin 300mg qpm, atarax 25mg prn, seroquel 50mg qpm, sertraline 100mg qd",44,,12,2026-01-16,,17
+7723,follow_up_1_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-07-10,,
+7724,baseline_arm_1,,,,,,,,,,,,,,,49,,,,,,,,,,,,,,,0,David Wing,"(Lisinopril, 5mg, q.d, p.o, October 2025/ongoing)",,,0,2026-01-20,,0
+7725,baseline_arm_1,,,,,,,,,,,,,,,26,,,,,,,,,,,,,,,0,Jade Johnston ,,,,0,2026-01-22,,1
+7726,baseline_arm_1,,,,,,,,,,,,,,,31,,,,,,,,,,,,,,,0,Natalie Rosen ,,,,0,2026-01-26,,0
+7727,baseline_arm_1,,,,,,,,,,,,,,,54,,,,,,,,,,,,,,,0,Frank Torres ,statin/high cholesterol/daily/night/PO/2003/ongoing,,,0,2026-01-29,,0
+7728,baseline_arm_1,,,,,,,,,,,,,,,52,,,,,,,,,,,,,,,0,Patricia Torres,,,,0,2026-01-29,,0
+7729,baseline_arm_1,,,,,,,,,,,,,,,38,,,,,,,,,,,,,,,0,Ana Quintana ,metformin/diabetes/500mg/AM/night/2BID/PO/2011/ongoing  Ozempic/diabetes/1ml/AM/injection/June 2025/ongoing  Tretinoin/acne/0.01%/night/face/2025/ongoing  Clindamycin acne/PRN/face/2025/ongoing  Vitamin D/AM/2x/weekly/PO/2026/ongoing  Fluocinomide/ezcema/0.05%/PRN/skin/2000/ongoing,,,0,2026-02-02,,0
+7730,baseline_arm_1,1,2,0,0,1,0,1,1,1,0,0,0,1,0,47,,,,,,,,,,,,,,,21,Francisco Delgado,"gabapentin, 400 mg, AM and PM and Night, 3 times a day, PD, 2024, ongoing    suboxone addiction",8,,4,2026-02-05,,9.5
+7731,baseline_arm_1,,,,,,,,,,,,,,,39,,,,,,,,,,,,,,,0,John Quinn,,,,0,2026-02-06,,0
+7732,baseline_arm_1,,,,,,,,,,,,,,,43,,,,,,,,,,,,,,,0,Markus Levin,,,,0,2026-02-27,,0
+7733,baseline_arm_1,,,,,,,,,,,,,,,35,,,,,,,,,,,,,,,0,Joshua Grimm,,,,0,2026-03-04,,0
+7734,baseline_arm_1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,19,,,,,,,,,,,,,,,0,Ethan Daniel Essig,"Prozac, Anxiety, 20mg, morning, everyday, orally, (1/29/26) ongoing    Lorazepam, panic attacks, 0.5mg, as needed, 2x a day, orally, (2/20/26), ongoing",0,,0,2026-03-06,,1
+7735,baseline_arm_1,0,3,0,0,1,0,4,0,0,0,0,0,0,0,30,,,,,,,,,,,,,,,0,Brandy Baldivia ,,8,,0,2026-03-11,,0
+7736,baseline_arm_1,0,1,2,2,3,2,1,1,2,2,1,2,2,0,65,2,1,1,1,3,2,1,4,2,1,1,1,0,0,31,Michael Cianciolo,"Atorvastatin, 20 mg, 1, AM, daily, high cholesterol, ongoing",21,20,6,2026-03-12,,3
+7737,baseline_arm_1,,,,,,,,,,,,,,,58,,,,,,,,,,,,,,,0,Kathryn Sturch ,"zyrtec/allergies/10mg/night/daily/PO/2020/ongoing  voltaren/gel/pain/1%gel/prn/prn/topical/2024/ongoing  estring/vaginal/dryness/7.5mcg/internal/internal/vaginal/2023/ongoing  exemestane/preventcancer/25mg/afternoon/daily/PO/2025/ongoing  gabapentin/hotflashes/200mg/afternoon,night/2xdaily/PO/2025/ongoing  mirapex/restless leg syndrome/0.5mg/afternoon/night/2xdaily/PO/2012/ongoing",,,0,2026-03-16,,0
+7738,baseline_arm_1,1,1,0,0,1,0,0,1,1,0,0,0,0,1,46,0,0,0,0,1,0,1,1,1,0,1,0,1,0,16,Fernando Gonzales ,"(Citalopram, Anxiety, 40 mg, q.d, p.o, 2008/ongoing)  (Trazodone, Sleep, 50 mg, q.d, p.o, 2008/ongoing)  (Propanalo, Anxiety, 10 mg, q.d, p.o, 2008/ongoing)  (Risperidone, 5 mg, q.d, p.o, 2026/ongoing)",6,6,6,2026-03-16,,4
+7738,follow_up_1_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+7739,baseline_arm_1,,,,,,,,,,,,,,,26,,,,,,,,,,,,,,,0,Cameron Fralick ,,,,0,2026-03-30,,0
+7740,baseline_arm_1,,,,,,,,,,,,,,,41,,,,,,,,,,,,,,,0,Hallie Johnson,"Adderall, ADHD, 30mg in the AM, daily, orally, ongoing  Wellbutrin, anxiety/depression, 300mg in the AM, daily, orally, ongoing",,,0,2026-04-13,,0
+7741,baseline_arm_1,1,1,0,0,1,0,1,1,0,0,0,1,1,1,41,0,0,0,0,0,0,1,0,0,0,0,0,0,0,2,Todd Monzingo,"escialopram, 30mg, morning, everyday, orally, 2017, yes    alprazolam, 10mg, when needed, orally, 2016, no 2017",8,1,0,2026-04-14,,0
+7742,baseline_arm_1,,,,,,,,,,,,,,,25,,,,,,,,,,,,,,,0,Pauline Escoto ,,,,0,2026-04-20,,0
+7743,baseline_arm_1,,,,,,,,,,,,,,,56,,,,,,,,,,,,,,,0,Tracie Egbert,Wellbutrin/depression/100mg/AM/daily/PO/2005/ongoing,,,0,2026-04-24,,0
+7744,baseline_arm_1,,,,,,,,,,,,,,,56,,,,,,,,,,,,,,,0,Steven Johnson,zoloft/anxiety/50mg/daily/PO/2006/onging,,,0,2026-04-24,,0
+7745,baseline_arm_1,,,,,,,,,,,,,,,31,,,,,,,,,,,,,,,0,Brenda Cruz,,,,0,2026-05-06,,0
+7746,baseline_arm_1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,Luis Nova ,"Testosterone, low testosterone (reason for taking), weekly frequency, injection, started Oct 25 ongoing.   Amlodipine, High BP, 10 mg, daily, orally, started 2018, ongoing.  Olmmed, High BP, 40/25 mg, morning, orally, 2018, ongoing.",0,0,1,2026-05-08,,0
+7747,baseline_arm_1,,,,,,,,,,,,,,,56,,,,,,,,,,,,,,,0,Julie Moritz,Estradiol/menopause/.5mg/patch/weekly/2023/ongoing  Progesterone/menopause/200mg/night/daily/PO/2024/ongoing,,,0,2026-05-11,,2.5
+7748,baseline_arm_1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,34,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,Victoria Stone,"Celexa, 20mg, morning, 1x daily, orally, 2023, yes",0,0,0,2026-05-18,,0
+7749,baseline_arm_1,,,,,,,,,,,,,,,22,,,,,,,,,,,,,,,0,Rayya Islam ,"pristiq (anxiety, 25, every morning, oral, started 2 years ago, ongoing)  adderall (ADHD, 10, morning, midday, everyday, oral, 6 months, ongoing)",,,0,2026-05-18,,0
+7750,baseline_arm_1,,,,,,,,,,,,,,,24,,,,,,,,,,,,,,,0,Alyxandra Bartolovich ,"lexapro (5mg, every night, orally, start Nov 2025, ongoing)",,,0,2026-05-21,0,1
+7751,baseline_arm_1,,,,,,,,,,,,,,,26,,,,,,,,,,,,,,,0,Jessica Villalobos,"Hiperprolaxtine, hormonal, 0.5mg, x3 daily, orally, 2020, ongoing",,,0,2026-05-26,,
+7752,baseline_arm_1,,,,,,,,,,,,,,,61,,,,,,,,,,,,,,,0,Laura Linares ,"Trazadone (anxiety, 50mg, orally taken every night, start Jan 2026, ongoing)  estradiol (menopause, 1gr, 2 times a week, vaginal, start 2021, ongoing)",,,0,2026-06-02,,0
+7753,baseline_arm_1,,,,,,,,,,,,,,,73,,,,,,,,,,,,,,,0,Bruce Springer ,,,,0,2026-06-01,,
+7754,baseline_arm_1,0,4,3,0,3,1,0,0,4,0,0,0,0,0,30,3,4,3,2,4,4,3,4,4,4,3,3,4,4,24,Zachary Travis,"Zoloft, depression, 200mg, two times, daily, orally, 9/25, ongoing",15,49,2,2026-06-03,,4
+7755,baseline_arm_1,,,,,,,,,,,,,,,21,,,,,,,,,,,,,,,0,Eliane Azure ,,,,0,2026-06-05,,0
+7756,baseline_arm_1,,,,,,,,,,,,,,,52,,,,,,,,,,,,,,,25,Jason Peart ,Ingrezza/60mg/daily/AM/ongoing  Lipitor/cholesterol/40mg/AM/daily/ongoing,,,4,2026-06-08,,0
+7757,baseline_arm_1,,,,,,,,,,,,,,,32,,,,,,,,,,,,,,,0,Ellen Heenan ,"Hailey 24 Fe (once every morning, started 2020, ongoing)  Nucala (once a month, started 2023, ongoing)",,,0,2026-06-17,,0
+7758,baseline_arm_1,2,,0,0,3,0,0,2,0,0,0,0,0,0,45,1,1,0,0,0,0,0,1,0,0,0,0,0,0,18,Paola Monsalve,,7,3,6,2026-06-22,,0
+7759,baseline_arm_1,,,,,,,,,,,,,,,29,,,,,,,,,,,,,,,0,gillian belgique,"Dasatinib (CML, 100 mg, daily intake, start 2018, ongoing)",,,0,2026-06-30,,0
+7760,baseline_arm_1,,,,,,,,,,,,,,,40,,,,,,,,,,,,,,,0,Ben Airheart,"(Lisinopril, Blood Pressure, 25 mg, q.d, p.o, Jan 2021/ongoing)  (Metformin, Diabetes, 500 mg, 2 times a day, p.o, April 2022/ongoing)",,,0,2026-07-01,,0
+7761,baseline_arm_1,,,,,,,,,,,,,,,25,,,,,,,,,,,,,,,0,Brianna Rodriguez ,"(Yaz, everyday, p.o, 04-2026/ongoing)  (Prozac, 5 times a month, p.o, 08-2024/04-2024)",,,0,2026-07-06,,2.5
+7762,baseline_arm_1,,,,,,,,,,,,,,,65,,,,,,,,,,,,,,,0,Judith Welty,"Amlodipine, blood pressure, morning, everyday, p.o, start 2015-ongoing",,,0,2026-07-07,,1
+7763,baseline_arm_1,,,,,,,,,,,,,,,22,,,,,,,,,,,,,,,0,Lilly Mulvaney ,seroquel/100mg/bight/daily/PO/June 2025/ongoing  cymbalta/depression/90mg/morning/daily/PO/May 2025/ongoing,,,0,2026-07-21,,0
+7764,baseline_arm_1,,,,,,,,,,,,,,,22,,,,,,,,,,,,,,,0,Abigail Wooley,,,,0,2026-07-22,,0
+9009,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Reed Rosling,,,,,2011-11-08,,
+9009,follow_up_1_arm_1,,,,,,,,,,,,,,,67,,,,,,,,,,,,,,,0,Reed Rosling,,,,0,2013-09-09,,
+9009,follow_up_2_arm_1,,,,,,,,,,,,,,,68,,,,,,,,,,,,,,,1,Reed Rosling,,,,0,2014-08-20,,
+9009,follow_up_3_arm_1,,,,,,,,,,,,,,,69,,,,,,,,,,,,,,,0,Reed Rosling,,,,0,2015-06-22,,
+9009,follow_up_4_arm_1,,,,,,,,,,,,,,,70,,,,,,,,,,,,,,,0,Reed Rosling,,,,0,2016-10-05,,
+9009,follow_up_5_arm_1,,,,,,,,,,,,,,,71,,,,,,,,,,,,,,,2,Reed Rosling,,,,0,2017-08-17,,
+9009,follow_up_6_arm_1,,,,,,,,,,,,,,,72,,,,,,,,,,,,,,,2,Reed Rosling,,,,0,2018-09-27,,
+9009,follow_up_7_arm_1,,,,,,,,,,,,,,,73,,,,,,,,,,,,,,,0,Reed Rosling,,,,0,2019-08-21,,
+9009,follow_up_8_arm_1,,,,,,,,,,,,,,,74,,,,,,,,,,,,,,,1,Reed Rosling,,,,0,2020-10-09,,
+9014,baseline_arm_1,,,,,,,,,,,,,,,37,,,,,,,,,,,,,,,,,,,,,,,
+9021,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Cait Casey,,,,,2013-03-02,,
+9021,follow_up_1_arm_1,,,,,,,,,,,,,,,71,,,,,,,,,,,,,,,1,Cait Casey,,,,,2015-03-18,,
+9021,follow_up_2_arm_1,,,,,,,,,,,,,,,72,,,,,,,,,,,,,,,5,Cait Casey,,,,,2016-03-23,,
+9021,follow_up_3_arm_1,,,,,,,,,,,,,,,73,,,,,,,,,,,,,,,1,Cait Casey,,,,,2017-03-07,,
+9021,follow_up_4_arm_1,,,,,,,,,,,,,,,74,,,,,,,,,,,,,,,0,Cait Casey,,,,,2018-06-18,,
+9021,follow_up_5_arm_1,,,,,,,,,,,,,,,75,,,,,,,,,,,,,,,0,Cait Casey,,,,,2019-04-30,,
+9021,follow_up_6_arm_1,,,,,,,,,,,,,,,76,,,,,,,,,,,,,,,0,Cait Casey,,,,,2020-06-23,,
+9021,follow_up_7_arm_1,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,0,Cait Casey,,,,,2024-04-15,,
+9060,baseline_arm_1,,,,,,,,,,,,,,,46,,,,,,,,,,,,,,,1,Sam Boukas,,,,0,,,
+9060,follow_up_1_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Sam Boukas,,,,,,,
+9060,follow_up_2_arm_1,,,,,,,,,,,,,,,47,,,,,,,,,,,,,,,1,Sam Boukas,,,,0,,,
+9060,follow_up_3_arm_1,,,,,,,,,,,,,,,49,,,,,,,,,,,,,,,0,Sam Boukas,,,,0,,,
+9060,follow_up_4_arm_1,,,,,,,,,,,,,,,51,,,,,,,,,,,,,,,0,Sam Boukas,,,,0,,,
+9060,follow_up_5_arm_1,,,,,,,,,,,,,,,52,,,,,,,,,,,,,,,0,Sam Boukas,,,,0,,,
+9060,follow_up_6_arm_1,,,,,,,,,,,,,,,56,,,,,,,,,,,,,,,0,Sam Boukas,N/A,,,0,2025-09-09,,0
+9065,baseline_arm_1,,,,,,,,,,,,,,,75,,,,,,,,,,,,,,,0,Terry Tanaka,,,,0,,,
+9065,follow_up_1_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Terry Tanaka,,,,,,,
+9065,follow_up_2_arm_1,,,,,,,,,,,,,,,76,,,,,,,,,,,,,,,1,Terry Tanaka,,,,0,,,
+9065,follow_up_3_arm_1,,,,,,,,,,,,,,,77,,,,,,,,,,,,,,,2,Terry Tanaka,,,,0,,,
+9065,follow_up_4_arm_1,,,,,,,,,,,,,,,78,,,,,,,,,,,,,,,0,Terry Tanaka,,,,0,,,
+9065,follow_up_5_arm_1,,,,,,,,,,,,,,,79,,,,,,,,,,,,,,,0,Terry Tanaka,,,,0,,,
+9065,follow_up_6_arm_1,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,0,Terry Tanaka,,,,0,,,
+9065,follow_up_7_arm_1,,,,,,,,,,,,,,,81,,,,,,,,,,,,,,,0,Terry Tanaka,,,,0,,,
+9065,follow_up_8_arm_1,,,,,,,,,,,,,,,82,,,,,,,,,,,,,,,0,Terry Tanaka,,,,0,,,
+9065,follow_up_9_arm_1,,,,,,,,,,,,,,,83,,,,,,,,,,,,,,,0,Terry Tanaka,,,,0,,,
+9065,follow_up_10_arm_1,,,,,,,,,,,,,,,85,,,,,,,,,,,,,,,0,Terry Tanaka,,,,0,,,
+9065,follow_up_11_arm_1,,,,,,,,,,,,,,,86,,,,,,,,,,,,,,,1,Terry Tanaka,,,,0,,,
+9065,follow_up_12_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Terry Tanaka,,,,,2025-02-21,,
+9065,follow_up_13_arm_1,,,,,,,,,,,,,,,87,,,,,,,,,,,,,,,0,Terry Tanaka,,,,0,2025-10-08,,1
+9066,baseline_arm_1,,,,,,,,,,,,,,,73,,,,,,,,,,,,,,,1,Margaret Schroeder,,,,0,,,
+9066,follow_up_1_arm_1,,,,,,,,,,,,,,,74,,,,,,,,,,,,,,,2,Margaret Schroeder,,,,0,,,
+9066,follow_up_2_arm_1,,,,,,,,,,,,,,,76,,,,,,,,,,,,,,,2,Margaret Schroeder,,,,0,,,
+9066,follow_up_3_arm_1,,,,,,,,,,,,,,,77,,,,,,,,,,,,,,,2,Margaret Schroeder,,,,0,,,
+9066,follow_up_4_arm_1,,,,,,,,,,,,,,,77,,,,,,,,,,,,,,,2,Margaret Schroeder,,,,0,,,
+9066,follow_up_5_arm_1,,,,,,,,,,,,,,,78,,,,,,,,,,,,,,,2,Margaret Schroeder,,,,0,,,
+9066,follow_up_6_arm_1,,,,,,,,,,,,,,,79,,,,,,,,,,,,,,,2,Margaret Schroeder,,,,0,,,
+9066,follow_up_7_arm_1,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,2,Margaret Schroeder,,,,0,,,
+9066,follow_up_8_arm_1,,,,,,,,,,,,,,,81,,,,,,,,,,,,,,,2,Margaret Schroeder,,,,0,,,
+9066,follow_up_9_arm_1,,,,,,,,,,,,,,,83,,,,,,,,,,,,,,,2,Margaret Schroeder,,,,0,,,
+9066,follow_up_10_arm_1,,,,,,,,,,,,,,,84,,,,,,,,,,,,,,,2,Margaret Schroeder,,,,0,,,
+9066,follow_up_11_arm_1,,,,,,,,,,,,,,,84,,,,,,,,,,,,,,,0,Margaret Schroeder,,,,0,,,
+9067,baseline_arm_1,,,,,,,,,,,,,,,65,,,,,,,,,,,,,,,0,Satish Satpute,,,,0,,,
+9067,follow_up_1_arm_1,,,,,,,,,,,,,,,66,,,,,,,,,,,,,,,0,Satish Satpute,,,,0,,,
+9067,follow_up_2_arm_1,,,,,,,,,,,,,,,67,,,,,,,,,,,,,,,1,Satish Satpute,,,,0,,,
+9067,follow_up_3_arm_1,,,,,,,,,,,,,,,68,,,,,,,,,,,,,,,2,Satish Satpute,,,,0,,,
+9067,follow_up_4_arm_1,,,,,,,,,,,,,,,69,,,,,,,,,,,,,,,0,Satish Satpute,,,,0,,,
+9067,follow_up_5_arm_1,,,,,,,,,,,,,,,70,,,,,,,,,,,,,,,0,Satish Satpute,,,,0,,,
+9067,follow_up_6_arm_1,,,,,,,,,,,,,,,71,,,,,,,,,,,,,,,0,Satish Satpute,,,,0,,,
+9067,follow_up_7_arm_1,,,,,,,,,,,,,,,72,,,,,,,,,,,,,,,0,Satish Satpute,,,,0,,,
+9067,follow_up_8_arm_1,,,,,,,,,,,,,,,73,,,,,,,,,,,,,,,0,Satish Satpute,,,,0,,,
+9067,follow_up_9_arm_1,,,,,,,,,,,,,,,74,,,,,,,,,,,,,,,0,Satish Satpute,,,,0,,,
+9067,follow_up_10_arm_1,,,,,,,,,,,,,,,75,,,,,,,,,,,,,,,0,Satish Satpute,,,,0,,,
+9067,follow_up_11_arm_1,,,,,,,,,,,,,,,76,,,,,,,,,,,,,,,0,Satish Satpute,,,,0,,,
+9067,follow_up_12_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+9067,follow_up_13_arm_1,,,,,,,,,,,,,,,78,,,,,,,,,,,,,,,0,Satish Satpute,,,,0,2026-03-31,,0
+9069,baseline_arm_1,,,,,,,,,,,,,,,57,,,,,,,,,,,,,,,4,Patricia (Xinia) Fillare,,,,0,,,
+9069,follow_up_1_arm_1,,,,,,,,,,,,,,,59,,,,,,,,,,,,,,,2,Patricia (Xinia) Fillare,,,,0,,,
+9069,follow_up_2_arm_1,,,,,,,,,,,,,,,68,,,,,,,,,,,,,,,0,Patricia (Xinia) Fillare,,,,0,,,
+9069,follow_up_3_arm_1,,,,,,,,,,,,,,,70,,,,,,,,,,,,,,,0,Patricia Fillare ,"Mestinon, mysasthenia gravis, 60mg 6x daily, orally, started 2002, ongoing",,,0,2026-04-02,,0
+9070,baseline_arm_1,,,,,,,,,,,,,,,54,,,,,,,,,,,,,,,1,Scott Brittain,,,,0,,,
+9070,follow_up_1_arm_1,,,,,,,,,,,,,,,55,,,,,,,,,,,,,,,0,Scott Brittain,,,,0,,,
+9071,baseline_arm_1,,,,,,,,,,,,,,,27,,,,,,,,,,,,,,,0,Katie Cameron,,,,0,,,
+9071,follow_up_1_arm_1,,,,,,,,,,,,,,,28,,,,,,,,,,,,,,,0,Katie Cameron,,,,0,,,
+9071,follow_up_2_arm_1,,,,,,,,,,,,,,,29,,,,,,,,,,,,,,,0,Katie Cameron,,,,0,,,
+9071,follow_up_3_arm_1,,,,,,,,,,,,,,,32,,,,,,,,,,,,,,,0,Katie Cameron,,,,0,,,
+9071,follow_up_4_arm_1,,,,,,,,,,,,,,,34,,,,,,,,,,,,,,,0,Katie Cameron,,,,0,,,
+9073,baseline_arm_1,,,,,,,,,,,,,,,50,,,,,,,,,,,,,,,0,Mark Steevens,,,,,,,
+9073,follow_up_1_arm_1,,,,,,,,,,,,,,,51,,,,,,,,,,,,,,,0,Mark Steevens,,,,,,,
+9073,follow_up_2_arm_1,,,,,,,,,,,,,,,52,,,,,,,,,,,,,,,0,Mark Steevens,,,,,,,
+9073,follow_up_3_arm_1,,,,,,,,,,,,,,,53,,,,,,,,,,,,,,,0,Mark Steevens,,,,,,,
+9073,follow_up_4_arm_1,,,,,,,,,,,,,,,55,,,,,,,,,,,,,,,0,Mark Steevens,,,,,,,
+9073,follow_up_5_arm_1,,,,,,,,,,,,,,,56,,,,,,,,,,,,,,,0,Mark Steevens,,,,,,,
+9073,follow_up_6_arm_1,,,,,,,,,,,,,,,57,,,,,,,,,,,,,,,0,Mark Steevens,,,,,,,
+9074,baseline_arm_1,,,,,,,,,,,,,,,34,,,,,,,,,,,,,,,0,Mark Lopez,,,,0,2014-03-24,,
+9074,follow_up_1_arm_1,,,,,,,,,,,,,,,35,,,,,,,,,,,,,,,0,Mark Lopez,,,,0,2015-02-18,,
+9074,follow_up_2_arm_1,,,,,,,,,,,,,,,36,,,,,,,,,,,,,,,0,Mark Lopez,,,,0,2016-02-24,,
+9074,follow_up_3_arm_1,,,,,,,,,,,,,,,37,,,,,,,,,,,,,,,0,Mark Lopez,,,,0,2017-04-27,,
+9074,follow_up_4_arm_1,,,,,,,,,,,,,,,37,,,,,,,,,,,,,,,0,Mark Lopez,,,,0,2018-01-05,,
+9074,follow_up_5_arm_1,,,,,,,,,,,,,,,38,,,,,,,,,,,,,,,0,Mark Lopez,,,,0,2019-01-03,,
+9074,follow_up_6_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Mark Lopez,,,,,,,
+9074,follow_up_7_arm_1,,,,,,,,,,,,,,,41,,,,,,,,,,,,,,,0,Mark Lopez,,,,0,2021-11-16,,
+9074,follow_up_8_arm_1,,,,,,,,,,,,,,,42,,,,,,,,,,,,,,,0,Mark Lopez,,,,0,2022-12-13,,
+9074,follow_up_9_arm_1,,,,,,,,,,,,,,,43,,,,,,,,,,,,,,,0,Mark Lopez,,,,0,2023-09-13,,
+9074,follow_up_10_arm_1,,,,,,,,,,,,,,,45,,,,,,,,,,,,,,,0,Mark Lopez,,,,0,2025-05-16,,0
+9075,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Susan Springer,,,,,,,
+9076,baseline_arm_1,,,,,,,,,,,,,,,59,,,,,,,,,,,,,,,0,Cynthia Wells (Cindy Wineinger),,,,,2014-07-16,,
+9076,follow_up_1_arm_1,,,,,,,,,,,,,,,60,,,,,,,,,,,,,,,0,Cynthia Wells (Cindy Wineinger),,,,,2015-09-30,,
+9076,follow_up_2_arm_1,,,,,,,,,,,,,,,61,,,,,,,,,,,,,,,0,Cynthia Wells (Cindy Wineinger),,,,,2016-06-21,,
+9076,follow_up_3_arm_1,,,,,,,,,,,,,,,62,,,,,,,,,,,,,,,0,Cynthia Wells (Cindy Wineinger),,,,,2017-09-19,,
+9076,follow_up_4_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Cynthia Wells (Cindy Wineinger),,,,,,,
+9076,follow_up_5_arm_1,,,,,,,,,,,,,,,64,,,,,,,,,,,,,,,0,Cynthia Wells (Cindy Wineinger),,,,,2019-02-11,,
+9076,follow_up_6_arm_1,,,,,,,,,,,,,,,64,,,,,,,,,,,,,,,0,Cynthia Wells (Cindy Wineinger),,,,,2019-10-14,,
+9076,follow_up_7_arm_1,,,,,,,,,,,,,,,66,,,,,,,,,,,,,,,0,Cynthia Wells (Cindy Wineinger),,,,,2020-12-07,,
+9076,follow_up_8_arm_1,,,,,,,,,,,,,,,67,,,,,,,,,,,,,,,0,Cynthia Wells (Cindy Wineinger),,,,,2022-09-09,,
+9077,baseline_arm_1,,,,,,,,,,,,,,,50,,,,,,,,,,,,,,,1,Raelene Martinez,,,,0,,,
+9078,baseline_arm_1,,,,,,,,,,,,,,,67,,,,,,,,,,,,,,,1,Linda Martinez,,,,,,,
+9078,follow_up_1_arm_1,,,,,,,,,,,,,,,68,,,,,,,,,,,,,,,4,Linda Martinez,,,,,,,
+9079,baseline_arm_1,,,,,,,,,,,,,,,63,,,,,,,,,,,,,,,5,Linda Pohl,,,,0,,,
+9079,follow_up_1_arm_1,,,,,,,,,,,,,,,64,,,,,,,,,,,,,,,6,Linda Pohl,,,,0,,,
+9079,follow_up_2_arm_1,,,,,,,,,,,,,,,65,,,,,,,,,,,,,,,3,Linda Pohl,,,,0,,,
+9079,follow_up_3_arm_1,,,,,,,,,,,,,,,66,,,,,,,,,,,,,,,3,Linda Pohl,,,,0,,,
+9079,follow_up_4_arm_1,,,,,,,,,,,,,,,68,,,,,,,,,,,,,,,3,Linda Pohl,,,,0,,,
+9079,follow_up_5_arm_1,,,,,,,,,,,,,,,69,,,,,,,,,,,,,,,2,Linda Pohl,,,,0,,,
+9079,follow_up_6_arm_1,,,,,,,,,,,,,,,70,,,,,,,,,,,,,,,2,Linda Pohl,,,,0,,,
+9079,follow_up_7_arm_1,,,,,,,,,,,,,,,70,,,,,,,,,,,,,,,2,Linda Pohl,,,,0,,,
+9079,follow_up_8_arm_1,,,,,,,,,,,,,,,73,,,,,,,,,,,,,,,2,Linda Pohl,,,,0,,,
+9079,follow_up_9_arm_1,,,,,,,,,,,,,,,74,,,,,,,,,,,,,,,0,Linda Pohl,,,,0,,,
+9079,follow_up_10_arm_1,,,,,,,,,,,,,,,75,,,,,,,,,,,,,,,0,Linda Pohl,"(Pilocarpine, 3mg, 3 times a day q.d, ongoing)  (Warfarin, AVR, 3 mg, q.d, 1990, ongoing)  (Atorvastatin, ongoing)",,,0,2026-01-26,,0
+9080,baseline_arm_1,,,,,,,,,,,,,,,58,,,,,,,,,,,,,,,3,Rayne Rodriguez,,,,,,,
+9080,follow_up_1_arm_1,,,,,,,,,,,,,,,61,,,,,,,,,,,,,,,2,Rayne Rodriguez,,,,,,,
+9081,baseline_arm_1,,,,,,,,,,,,,,,21,,,,,,,,,,,,,,,0,Melanie Walker,,,,,,,
+9082,baseline_arm_1,,,,,,,,,,,,,,,29,,,,,,,,,,,,,,,0,Christopher Lefever,,,,0,,,
+9082,follow_up_1_arm_1,,,,,,,,,,,,,,,32,,,,,,,,,,,,,,,0,Christopher Lefever,,,,0,,,
+9082,follow_up_2_arm_1,,,,,,,,,,,,,,,33,,,,,,,,,,,,,,,0,Christopher Lefever,,,,0,,,
+9082,follow_up_3_arm_1,,,,,,,,,,,,,,,34,,,,,,,,,,,,,,,0,Christopher Lefever,,,,0,,,
+9082,follow_up_4_arm_1,,,,,,,,,,,,,,,37,,,,,,,,,,,,,,,0,Christopher Lefever,,,,0,,,
+9082,follow_up_5_arm_1,,,,,,,,,,,,,,,38,,,,,,,,,,,,,,,0,Christopher Lefever,,,,0,,,
+9082,follow_up_6_arm_1,,,,,,,,,,,,,,,40,,,,,,,,,,,,,,,1,Christopher Lefever,,,,0,2025-06-24,,
+9083,baseline_arm_1,,,,,,,,,,,,,,,27,,,,,,,,,,,,,,,0,Michelle Collett (Lefever),,,,0,,,
+9083,follow_up_1_arm_1,,,,,,,,,,,,,,,28,,,,,,,,,,,,,,,0,Michelle Collett (Lefever),,,,0,,,
+9083,follow_up_2_arm_1,,,,,,,,,,,,,,,29,,,,,,,,,,,,,,,0,Michelle Collett (Lefever),,,,0,,,
+9083,follow_up_3_arm_1,,,,,,,,,,,,,,,30,,,,,,,,,,,,,,,1,Michelle Collett (Lefever),,,,0,,,
+9083,follow_up_4_arm_1,,,,,,,,,,,,,,,31,,,,,,,,,,,,,,,0,Michelle Collett (Lefever),,,,0,,,
+9083,follow_up_5_arm_1,,,,,,,,,,,,,,,32,,,,,,,,,,,,,,,0,Michelle Collett (Lefever),,,,0,,,
+9083,follow_up_6_arm_1,,,,,,,,,,,,,,,33,,,,,,,,,,,,,,,0,Michelle Collett (Lefever),,,,0,,,
+9083,follow_up_7_arm_1,,,,,,,,,,,,,,,34,,,,,,,,,,,,,,,0,Michelle Collett (Lefever),,,,0,,,
+9083,follow_up_8_arm_1,,,,,,,,,,,,,,,35,,,,,,,,,,,,,,,0,Michelle Collett (Lefever),,,,0,,,
+9084,baseline_arm_1,,,,,,,,,,,,,,,16,,,,,,,,,,,,,,,8,Eva Lefever,,,,0,,,
+9086,baseline_arm_1,,,,,,,,,,,,,,,54,,,,,,,,,,,,,,,2,Mark Washabaugh,,,,0,,,
+9086,follow_up_1_arm_1,,,,,,,,,,,,,,,58,,,,,,,,,,,,,,,2,Mark Washabaugh,,,,0,,,
+9087,baseline_arm_1,,,,,,,,,,,,,,,55,,,,,,,,,,,,,,,0,Jeff Boyd,,,,,,,
+9087,follow_up_1_arm_1,,,,,,,,,,,,,,,58,,,,,,,,,,,,,,,0,Jeff Boyd,,,,,,,
+9087,follow_up_2_arm_1,,,,,,,,,,,,,,,62,,,,,,,,,,,,,,,0,Jeff Boyd,,,,,,,
+9100,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,David Bowe,,,,,,,
+9100,follow_up_1_arm_1,,,,,,,,,,,,,,,72,,,,,,,,,,,,,,,6,David Bowe,,,,,2017-05-03,,
+9100,follow_up_2_arm_1,,,,,,,,,,,,,,,73,,,,,,,,,,,,,,,6,David Bowe,,,,,2018-03-07,,
+9100,follow_up_3_arm_1,,,,,,,,,,,,,,,73,,,,,,,,,,,,,,,5,David Bowe,,,,,2019-02-13,,
+9100,follow_up_4_arm_1,,,,,,,,,,,,,,,75,,,,,,,,,,,,,,,6,David Bowe,,,,,2020-03-12,,
+9104,baseline_arm_1,,,,,,,,,,,,,,,78,,,,,,,,,,,,,,,9,Richard Denton,,,,0,,,
+9104,follow_up_1_arm_1,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,7,Richard Denton,,,,0,,,
+9104,follow_up_2_arm_1,,,,,,,,,,,,,,,81,,,,,,,,,,,,,,,8,Richard Denton,,,,0,,,
+9104,follow_up_3_arm_1,,,,,,,,,,,,,,,82,,,,,,,,,,,,,,,9,Richard Denton,,,,0,,,
+9106,baseline_arm_1,,,,,,,,,,,,,,,44,,,,,,,,,,,,,,,,,,,,,2016-07-17,,
+9107,baseline_arm_1,,,,,,,,,,,,,,,49,,,,,,,,,,,,,,,,,,,,,2016-07-15,,
+9109,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Margaret Gonzalez,,,,,,,
+9109,follow_up_1_arm_1,,,,,,,,,,,,,,,78,,,,,,,,,,,,,,,2,Margaret Gonzalez,,,,,2015-09-09,,
+9109,follow_up_2_arm_1,,,,,,,,,,,,,,,79,,,,,,,,,,,,,,,7,Margaret Gonzalez,,,,,2017-03-06,,
+9109,follow_up_3_arm_1,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,5,Margaret Gonzalez,,,,,2018-02-12,,
+9110,baseline_arm_1,,,,,,,,,,,,,,,67,,,,,,,,,,,,,,,5,(Uncle) Bob Lovellette,,,,0,,,
+9110,follow_up_1_arm_1,,,,,,,,,,,,,,,68,,,,,,,,,,,,,,,7,(Uncle) Bob Lovellette,,,,0,,,
+9110,follow_up_2_arm_1,,,,,,,,,,,,,,,69,,,,,,,,,,,,,,,6,(Uncle) Bob Lovellette,,,,0,,,
+9110,follow_up_3_arm_1,,,,,,,,,,,,,,,70,,,,,,,,,,,,,,,0,(Uncle) Bob Lovellette,,,,0,,,
+9110,follow_up_4_arm_1,,,,,,,,,,,,,,,71,,,,,,,,,,,,,,,0,(Uncle) Bob Lovellette,,,,0,,,
+9110,follow_up_5_arm_1,,,,,,,,,,,,,,,72,,,,,,,,,,,,,,,0,(Uncle) Bob Lovellette,,,,0,,,
+9110,follow_up_6_arm_1,,,,,,,,,,,,,,,73,,,,,,,,,,,,,,,0,(Uncle) Bob Lovellette,,,,0,,,
+9110,follow_up_7_arm_1,,,,,,,,,,,,,,,74,,,,,,,,,,,,,,,0,(Uncle) Bob Lovellette,,,,0,,,
+9110,follow_up_8_arm_1,,,,,,,,,,,,,,,75,,,,,,,,,,,,,,,0,(Uncle) Bob Lovellette,,,,0,,,
+9110,follow_up_9_arm_1,,,,,,,,,,,,,,,77,,,,,,,,,,,,,,,0,Bob Lovellette ,Abilify/depression/AM/daily/PO/1999/ongoing  Zoloft/depression/AM/daily/PO/1999/ongoing  Crestor/high LDL/PM/daily/PO/2020/ongoing,,,0,2025-08-26,,0
+9111,baseline_arm_1,,,,,,,,,,,,,,,34,,,,,,,,,,,,,,,0,J.D. (Jonathan) Tracy,,,,,,,
+9112,baseline_arm_1,,,,,,,,,,,,,,,59,,,,,,,,,,,,,,,4,Roy Pilcher,,,,0,,,
+9112,follow_up_1_arm_1,,,,,,,,,,,,,,,60,,,,,,,,,,,,,,,2,Roy Pilcher,,,,0,,,
+9112,follow_up_2_arm_1,,,,,,,,,,,,,,,61,,,,,,,,,,,,,,,3,Roy Pilcher,,,,0,,,
+9112,follow_up_3_arm_1,,,,,,,,,,,,,,,62,,,,,,,,,,,,,,,3,Roy Pilcher,,,,0,,,
+9112,follow_up_4_arm_1,,,,,,,,,,,,,,,63,,,,,,,,,,,,,,,4,Roy Pilcher,,,,0,,,
+9112,follow_up_5_arm_1,,,,,,,,,,,,,,,65,,,,,,,,,,,,,,,4,Roy Pilcher,,,,0,,,
+9112,follow_up_6_arm_1,,,,,,,,,,,,,,,66,,,,,,,,,,,,,,,0,Roy Pilcher,,,,0,,,
+9114,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,David Sholl,,,,,,,
+9115,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Lois Sholl,,,,,,,
+9116,baseline_arm_1,,,,,,,,,,,,,,,43,,,,,,,,,,,,,,,1,Brenda Hoffman,,,,0,,,
+9116,follow_up_1_arm_1,,,,,,,,,,,,,,,44,,,,,,,,,,,,,,,0,Brenda Hoffman,,,,0,,,
+9116,follow_up_2_arm_1,,,,,,,,,,,,,,,45,,,,,,,,,,,,,,,0,Brenda Hoffman,,,,0,,,
+9116,follow_up_3_arm_1,,,,,,,,,,,,,,,46,,,,,,,,,,,,,,,0,Brenda Hoffman,,,,0,,,
+9117,baseline_arm_1,,,,,,,,,,,,,,,56,,,,,,,,,,,,,,,1,Elda Wallett,,,,,2016-03-15,,
+9117,follow_up_1_arm_1,,,,,,,,,,,,,,,57,,,,,,,,,,,,,,,0,Elda Wallett,,,,,2017-01-17,,
+9117,follow_up_2_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Elda Wallett,,,,,2017-09-19,,
+9118,baseline_arm_1,,,,,,,,,,,,,,,39,,,,,,,,,,,,,,,0,Stephanie Smith,,,,0,,,
+9118,follow_up_1_arm_1,,,,,,,,,,,,,,,40,,,,,,,,,,,,,,,0,Stephanie Smith,,,,0,,,
+9118,follow_up_2_arm_1,,,,,,,,,,,,,,,41,,,,,,,,,,,,,,,0,Stephanie Smith,,,,0,,,
+9118,follow_up_3_arm_1,,,,,,,,,,,,,,,42,,,,,,,,,,,,,,,0,Stephanie Smith,,,,0,,,
+9118,follow_up_4_arm_1,,,,,,,,,,,,,,,44,,,,,,,,,,,,,,,0,Stephanie Smith,,,,0,,,
+9118,follow_up_5_arm_1,,,,,,,,,,,,,,,46,,,,,,,,,,,,,,,0,Stephanie Smith,,,,0,,,
+9118,follow_up_6_arm_1,,,,,,,,,,,,,,,47,,,,,,,,,,,,,,,0,Stephanie Smith,,,,0,,,
+9118,follow_up_7_arm_1,,,,,,,,,,,,,,,48,,,,,,,,,,,,,,,0,Stephanie Smith,,,,0,,,
+9118,follow_up_8_arm_1,,,,,,,,,,,,,,,49,,,,,,,,,,,,,,,0,Stephanie Smith,,,,0,2025-11-10,,0
+9119,baseline_arm_1,,,,,,,,,,,,,,,46,,,,,,,,,,,,,,,3,Bob Fernandez,,,,,,,
+9123,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Matt Alavi,,,,,,,
+9123,follow_up_1_arm_1,,,,,,,,,,,,,,,41,,,,,,,,,,,,,,,0,Matt Alavi,,,,0,2016-06-07,,
+9123,follow_up_2_arm_1,,,,,,,,,,,,,,,42,,,,,,,,,,,,,,,1,Matt Alavi,,,,0,2017-08-24,,
+9123,follow_up_3_arm_1,,,,,,,,,,,,,,,43,,,,,,,,,,,,,,,0,Matt Alavi,,,,0,2018-11-30,,
+9124,baseline_arm_1,,,,,,,,,,,,,,,44,,,,,,,,,,,,,,,0,Katherine Wellbrook,,,,,,,
+9124,follow_up_1_arm_1,,,,,,,,,,,,,,,46,,,,,,,,,,,,,,,0,Katherine Wellbrook,,,,,,,
+9124,follow_up_2_arm_1,,,,,,,,,,,,,,,48,,,,,,,,,,,,,,,0,Katherine Wellbrook,,,,,,,
+9125,baseline_arm_1,,,,,,,,,,,,,,,54,,,,,,,,,,,,,,,,,,,,,2016-07-14,,
+9126,baseline_arm_1,,,,,,,,,,,,,,,54,,,,,,,,,,,,,,,,,,,,,2016-06-23,,
+9128,baseline_arm_1,,,,,,,,,,,,,,,24,,,,,,,,,,,,,,,,,,,,,2016-06-06,,
+9129,baseline_arm_1,,,,,,,,,,,,,,,64,,,,,,,,,,,,,,,10,Amy Anderson,,,,0,,,
+9129,follow_up_1_arm_1,,,,,,,,,,,,,,,65,,,,,,,,,,,,,,,7,Amy Anderson,,,,0,,,
+9129,follow_up_2_arm_1,,,,,,,,,,,,,,,67,,,,,,,,,,,,,,,7,Amy Anderson,,,,0,,,
+9129,follow_up_3_arm_1,,,,,,,,,,,,,,,68,,,,,,,,,,,,,,,7,Amy Anderson,,,,0,,,
+9129,follow_up_4_arm_1,,,,,,,,,,,,,,,69,,,,,,,,,,,,,,,7,Amy Anderson,,,,0,,,
+9130,baseline_arm_1,,,,,,,,,,,,,,,54,,,,,,,,,,,,,,,,,,,,,2016-07-14,,
+9133,baseline_arm_1,,,,,,,,,,,,,,,54,,,,,,,,,,,,,,,,,,,,,,,
+9134,baseline_arm_1,,,,,,,,,,,,,,,54,,,,,,,,,,,,,,,,,,,,,,,
+9135,baseline_arm_1,,,,,,,,,,,,,,,30,,,,,,,,,,,,,,,,,,,,,,,
+9136,baseline_arm_1,,,,,,,,,,,,,,,67,,,,,,,,,,,,,,,4,Maria Labarrie,,,,0,2017-01-06,,
+9136,follow_up_1_arm_1,,,,,,,,,,,,,,,68,,,,,,,,,,,,,,,2,Maria Labarrie,,,,0,2018-01-09,,
+9136,follow_up_2_arm_1,,,,,,,,,,,,,,,69,,,,,,,,,,,,,,,0,Maria Labarrie,,,,0,2018-12-03,,
+9136,follow_up_3_arm_1,,,,,,,,,,,,,,,70,,,,,,,,,,,,,,,0,Maria Labarrie,,,,0,2020-01-22,,
+9136,follow_up_4_arm_1,,,,,,,,,,,,,,,71,,,,,,,,,,,,,,,0,Maria Labarrie,,,,0,2021-02-05,,
+9136,follow_up_5_arm_1,,,,,,,,,,,,,,,72,,,,,,,,,,,,,,,0,Maria Labarrie,,,,0,2022-01-26,,
+9136,follow_up_6_arm_1,,,,,,,,,,,,,,,73,,,,,,,,,,,,,,,0,Maria Labarrie,,,,0,2023-03-07,,
+9136,follow_up_7_arm_1,,,,,,,,,,,,,,,74,,,,,,,,,,,,,,,0,Maria Labarrie,,,,0,2024-01-09,,
+9136,follow_up_8_arm_1,,,,,,,,,,,,,,,75,,,,,,,,,,,,,,,0,Maria Labarrie,,,,0,2025-01-03,,
+9136,follow_up_9_arm_1,,,,,,,,,,,,,,,76,,,,,,,,,,,,,,,0,Maria Labarrie ,,,,0,2026-01-12,,0
+9137,baseline_arm_1,,,,,,,,,,,,,,,66,,,,,,,,,,,,,,,0,Lorenz Hilkes,,,,,,,
+9137,follow_up_1_arm_1,,,,,,,,,,,,,,,67,,,,,,,,,,,,,,,0,Lorenz Hilkes,,,,,,,
+9137,follow_up_2_arm_1,,,,,,,,,,,,,,,69,,,,,,,,,,,,,,,0,Lorenz Hilkes,,,,,,,
+9138,baseline_arm_1,,,,,,,,,,,,,,,25,,,,,,,,,,,,,,,0,Jessica Olmos,,,,,,,
+9138,follow_up_1_arm_1,,,,,,,,,,,,,,,27,,,,,,,,,,,,,,,0,Jessica Olmos,,,,,,,
+9138,follow_up_2_arm_1,,,,,,,,,,,,,,,28,,,,,,,,,,,,,,,0,Jessica Olmos,,,,,,,
+9138,follow_up_3_arm_1,,,,,,,,,,,,,,,29,,,,,,,,,,,,,,,0,Jessica Olmos,,,,,,,
+9139,baseline_arm_1,,,,,,,,,,,,,,,53,,,,,,,,,,,,,,,0,Valerie Cookson,,,,,,,
+9139,follow_up_1_arm_1,,,,,,,,,,,,,,,54,,,,,,,,,,,,,,,0,Valerie Cookson,,,,,,,
+9140,baseline_arm_1,,,,,,,,,,,,,,,51,,,,,,,,,,,,,,,0,Theresa Rodriguez,,,,,,,
+9141,baseline_arm_1,,,,,,,,,,,,,,,51,,,,,,,,,,,,,,,4,Pedro Martinez,,,,,,,
+9141,follow_up_1_arm_1,,,,,,,,,,,,,,,52,,,,,,,,,,,,,,,1,Pedro Martinez,,,,,,,
+9141,follow_up_2_arm_1,,,,,,,,,,,,,,,54,,,,,,,,,,,,,,,1,Pedro Martinez,,,,,,,
+9141,follow_up_3_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+9142,baseline_arm_1,,,,,,,,,,,,,,,35,,,,,,,,,,,,,,,1,Tarang Pene,,,,0,,,
+9142,follow_up_1_arm_1,,,,,,,,,,,,,,,38,,,,,,,,,,,,,,,0,Tarang Pene,,,,0,,,
+9142,follow_up_2_arm_1,,,,,,,,,,,,,,,39,,,,,,,,,,,,,,,0,Tarang Pene,,,,0,,,
+9142,follow_up_3_arm_1,,,,,,,,,,,,,,,39,,,,,,,,,,,,,,,0,Tarang Pene,,,,0,,,
+9142,follow_up_4_arm_1,,,,,,,,,,,,,,,40,,,,,,,,,,,,,,,0,Tarang Pene,,,,0,,,
+9142,follow_up_5_arm_1,,,,,,,,,,,,,,,43,,,,,,,,,,,,,,,0,Tarang Pene,,,,0,,,
+9142,follow_up_6_arm_1,,,,,,,,,,,,,,,44,,,,,,,,,,,,,,,0,Tarang Pene,,,,0,2025-12-12,,
+9143,baseline_arm_1,,,,,,,,,,,,,,,32,,,,,,,,,,,,,,,0,Michelle Ashlock,,,,,,,
+9144,baseline_arm_1,,,,,,,,,,,,,,,72,,,,,,,,,,,,,,,0,Sandra (Sandy) Jackson,,,,,,,
+9144,follow_up_1_arm_1,,,,,,,,,,,,,,,73,,,,,,,,,,,,,,,0,Sandra (Sandy) Jackson,,,,,,,
+9144,follow_up_2_arm_1,,,,,,,,,,,,,,,74,,,,,,,,,,,,,,,0,Sandra (Sandy) Jackson,,,,,,,
+9145,baseline_arm_1,,,,,,,,,,,,,,,71,,,,,,,,,,,,,,,3,Mike Merrill,,,,,,,
+9146,baseline_arm_1,,,,,,,,,,,,,,,26,,,,,,,,,,,,,,,2,Jorge Terrones,,,,,,,
+9146,follow_up_1_arm_1,,,,,,,,,,,,,,,27,,,,,,,,,,,,,,,0,Jorge Terrones,,,,,,,
+9146,follow_up_2_arm_1,,,,,,,,,,,,,,,28,,,,,,,,,,,,,,,0,Jorge Terrones,,,,,,,
+9146,follow_up_3_arm_1,,,,,,,,,,,,,,,29,,,,,,,,,,,,,,,0,Jorge Terrones,,,,,,,
+9146,follow_up_4_arm_1,,,,,,,,,,,,,,,30,,,,,,,,,,,,,,,0,Jorge Terrones,,,,,,,
+9146,follow_up_5_arm_1,,,,,,,,,,,,,,,30,,,,,,,,,,,,,,,0,Jorge Terrones,,,,,,,
+9146,follow_up_6_arm_1,,,,,,,,,,,,,,,32,,,,,,,,,,,,,,,0,Jorge Terrones,,,,,,,
+9148,baseline_arm_1,,,,,,,,,,,,,,,59,,,,,,,,,,,,,,,12,Michael (Mike) Bettencourt,,,,0,,,
+9148,follow_up_1_arm_1,,,,,,,,,,,,,,,60,,,,,,,,,,,,,,,5,Michael (Mike) Bettencourt,,,,0,,,
+9148,follow_up_2_arm_1,,,,,,,,,,,,,,,61,,,,,,,,,,,,,,,3,Michael (Mike) Bettencourt,,,,0,,,
+9148,follow_up_3_arm_1,,,,,,,,,,,,,,,62,,,,,,,,,,,,,,,4,Michael (Mike) Bettencourt,,,,0,,,
+9149,baseline_arm_1,,,,,,,,,,,,,,,71,,,,,,,,,,,,,,,2,Melissa Vasquez,,,,,,,
+9150,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Megan Carter,,,,,,,
+9150,follow_up_1_arm_1,,,,,,,,,,,,,,,29,,,,,,,,,,,,,,,0,Megan Carter,,,,0,,,
+9150,follow_up_2_arm_1,,,,,,,,,,,,,,,31,,,,,,,,,,,,,,,0,Megan Carter,,,,0,,,
+9150,follow_up_3_arm_1,,,,,,,,,,,,,,,32,,,,,,,,,,,,,,,0,Megan Carter,,,,0,,,
+9150,follow_up_4_arm_1,,,,,,,,,,,,,,,34,,,,,,,,,,,,,,,0,Megan Carter,,,,0,,,
+9150,follow_up_5_arm_1,,,,,,,,,,,,,,,34,,,,,,,,,,,,,,,0,Megan Carter,,,,0,,,
+9151,baseline_arm_1,,,,,,,,,,,,,,,34,,,,,,,,,,,,,,,0,Charlene Long,,,,,,,
+9151,follow_up_1_arm_1,,,,,,,,,,,,,,,35,,,,,,,,,,,,,,,0,Charlene Long,,,,,,,
+9151,follow_up_2_arm_1,,,,,,,,,,,,,,,36,,,,,,,,,,,,,,,0,Charlene Long,,,,,,,
+9153,baseline_arm_1,,,,,,,,,,,,,,,51,,,,,,,,,,,,,,,0,Michael Hotaling,,,,,,,
+9154,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Gabrielle Hotaling,,,,,,,
+9154,follow_up_1_arm_1,,,,,,,,,,,,,,,49,,,,,,,,,,,,,,,2,Gabrielle Hotaling,,,,,2017-04-20,,
+9155,baseline_arm_1,,,,,,,,,,,,,,,40,,,,,,,,,,,,,,,0,Michael Pastore,,,,,,,
+9155,follow_up_1_arm_1,,,,,,,,,,,,,,,41,,,,,,,,,,,,,,,0,Michael Pastore,,,,,,,
+9155,follow_up_2_arm_1,,,,,,,,,,,,,,,42,,,,,,,,,,,,,,,0,Michael Pastore,,,,,,,
+9155,follow_up_3_arm_1,,,,,,,,,,,,,,,44,,,,,,,,,,,,,,,0,Michael Pastore,,,,,,,
+9155,follow_up_4_arm_1,,,,,,,,,,,,,,,44,,,,,,,,,,,,,,,0,Michael Pastore,,,,,,,
+9155,follow_up_5_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2025-01-07,,
+9156,baseline_arm_1,,,,,,,,,,,,,,,57,,,,,,,,,,,,,,,0,Julie Lefever,,,,0,,,
+9156,follow_up_1_arm_1,,,,,,,,,,,,,,,58,,,,,,,,,,,,,,,0,Julie Lefever,,,,0,,,
+9156,follow_up_2_arm_1,,,,,,,,,,,,,,,59,,,,,,,,,,,,,,,0,Julie Lefever,,,,0,,,
+9156,follow_up_3_arm_1,,,,,,,,,,,,,,,60,,,,,,,,,,,,,,,0,Julie Lefever,,,,0,,,
+9156,follow_up_4_arm_1,,,,,,,,,,,,,,,62,,,,,,,,,,,,,,,0,Julie Lefever,,,,0,,,
+9156,follow_up_5_arm_1,,,,,,,,,,,,,,,64,,,,,,,,,,,,,,,0,Julie Lefever,,,,0,,,
+9156,follow_up_6_arm_1,,,,,,,,,,,,,,,65,,,,,,,,,,,,,,,0,Julie Lefever,,,,0,2025-06-24,,
+9157,baseline_arm_1,,,,,,,,,,,,,,,58,,,,,,,,,,,,,,,0,Christa Sloan,,,,0,2017-05-02,,
+9157,follow_up_1_arm_1,,,,,,,,,,,,,,,59,,,,,,,,,,,,,,,0,Christa Sloan,,,,0,2018-06-06,,
+9157,follow_up_2_arm_1,,,,,,,,,,,,,,,59,,,,,,,,,,,,,,,0,Christa Sloan,,,,0,2019-02-01,,
+9157,follow_up_3_arm_1,,,,,,,,,,,,,,,62,,,,,,,,,,,,,,,0,Christa Sloan,,,,0,2021-11-17,,
+9157,follow_up_4_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Christa Sloan,,,,,,,
+9157,follow_up_5_arm_1,,,,,,,,,,,,,,,63,,,,,,,,,,,,,,,0,Christa Sloan,,,,0,2022-12-07,,
+9158,baseline_arm_1,,,,,,,,,,,,,,,54,,,,,,,,,,,,,,,0,Alberto (Albert) Rodriguez,,,,0,,,
+9158,follow_up_1_arm_1,,,,,,,,,,,,,,,55,,,,,,,,,,,,,,,0,Alberto (Albert) Rodriguez,,,,0,,,
+9158,follow_up_2_arm_1,,,,,,,,,,,,,,,56,,,,,,,,,,,,,,,0,Alberto (Albert) Rodriguez,,,,0,,,
+9158,follow_up_3_arm_1,,,,,,,,,,,,,,,57,,,,,,,,,,,,,,,0,Alberto (Albert) Rodriguez,,,,0,,,
+9158,follow_up_4_arm_1,,,,,,,,,,,,,,,58,,,,,,,,,,,,,,,0,Alberto (Albert) Rodriguez,,,,0,,,
+9158,follow_up_5_arm_1,,,,,,,,,,,,,,,60,,,,,,,,,,,,,,,0,Alberto (Albert) Rodriguez,,,,0,,,
+9158,follow_up_6_arm_1,,,,,,,,,,,,,,,61,,,,,,,,,,,,,,,0,Alberto (Albert) Rodriguez,,,,0,,,
+9158,follow_up_7_arm_1,,,,,,,,,,,,,,,62,,,,,,,,,,,,,,,0,Alberto Rodriguez,"(Balsalazide, 750 mg, 3 times per day, p.o, 2009/ongoing)  (Lisinopril, 10 mg, q.d, p.o, 2016/ongoing)  (Atorvastain, 10 mg, q.d, p.o, 2016/ongoing)  (Famotidine, 40 mg, as needed 2 pills daily, p.o, 2024/ ongoing)",,,0,2025-08-27,,0
+9158,follow_up_8_arm_1,,,,,,,,,,,,,,,63,,,,,,,,,,,,,,,0,Alberto Rodriguez,"Balsalazide,750 mg, Day/midday/night, 3 pills/3x per day, orally, 2009, ongoing  Lisinopril, 10mg, morning, 1x daily, orally, 2016, ongoing  Atoryastatin, 10mg, night, 1x daily, orally, 2016, ongoing  Famotidine, 40 mg, as needed, 2 pills daily, orally, 2024, ongoing",,,0,2026-05-27,,0
+9160,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Pedro Medina,,,,,,,
+9160,follow_up_1_arm_1,,,,,,,,,,,,,,,66,,,,,,,,,,,,,,,0,Pedro Medina,,,,,,,
+9161,baseline_arm_1,,,,,,,,,,,,,,,36,,,,,,,,,,,,,,,0,Selena Jordan,,,,,,,
+9163,baseline_arm_1,,,,,,,,,,,,,,,79,,,,,,,,,,,,,,,9,Valorie Schei,,,,,,,
+9164,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Kathy (Kathleen) Sommer,,,,,,,
+9165,baseline_arm_1,,,,,,,,,,,,,,,46,,,,,,,,,,,,,,,0,Michiel Lotter,,,,0,,,
+9165,follow_up_1_arm_1,,,,,,,,,,,,,,,47,,,,,,,,,,,,,,,0,Michiel Lotter,,,,0,,,
+9165,follow_up_2_arm_1,,,,,,,,,,,,,,,48,,,,,,,,,,,,,,,0,Michiel Lotter,,,,0,,,
+9165,follow_up_3_arm_1,,,,,,,,,,,,,,,49,,,,,,,,,,,,,,,0,Michiel Lotter,,,,0,,,
+9165,follow_up_4_arm_1,,,,,,,,,,,,,,,50,,,,,,,,,,,,,,,0,Michiel Lotter,,,,0,,,
+9165,follow_up_5_arm_1,,,,,,,,,,,,,,,54,,,,,,,,,,,,,,,0,Michiel Lotter,,,,0,2025-10-10,,0
+9166,baseline_arm_1,,,,,,,,,,,,,,,49,,,,,,,,,,,,,,,0,Laura Martinez,,,,,,,
+9167,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Thomas (Tom) Lira,,,,,,,
+9167,follow_up_1_arm_1,,,,,,,,,,,,,,,65,,,,,,,,,,,,,,,0,Thomas (Tom) Lira,,,,,,,
+9168,baseline_arm_1,,,,,,,,,,,,,,,57,,,,,,,,,,,,,,,0,Silvia Cabrera,,,,,,,
+9169,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Ashley (Katherine) Muncey,,,,,,,
+9169,follow_up_1_arm_1,,,,,,,,,,,,,,,45,,,,,,,,,,,,,,,0,Ashley (Katherine) Muncey,,,,0,2017-09-12,,
+9169,follow_up_2_arm_1,,,,,,,,,,,,,,,47,,,,,,,,,,,,,,,0,Ashley (Katherine) Muncey,,,,0,2018-09-26,,
+9169,follow_up_3_arm_1,,,,,,,,,,,,,,,47,,,,,,,,,,,,,,,0,Ashley (Katherine) Muncey,,,,0,2019-09-09,,
+9169,follow_up_4_arm_1,,,,,,,,,,,,,,,48,,,,,,,,,,,,,,,0,Ashley (Katherine) Muncey,,,,0,2020-09-03,,
+9169,follow_up_5_arm_1,,,,,,,,,,,,,,,49,,,,,,,,,,,,,,,0,Ashley (Katherine) Muncey,,,,0,2021-08-11,,
+9169,follow_up_6_arm_1,,,,,,,,,,,,,,,50,,,,,,,,,,,,,,,0,Ashley (Katherine) Muncey,,,,0,2022-07-25,,
+9169,follow_up_7_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Ashley (Katherine) Muncey,,,,,,,
+9169,follow_up_8_arm_1,,,,,,,,,,,,,,,53,,,,,,,,,,,,,,,0,Ashley (Katherine) Muncey,,,,0,2025-02-18,,
+9170,baseline_arm_1,,,,,,,,,,,,,,,58,,,,,,,,,,,,,,,0,Janice Torres,,,,,,,
+9170,follow_up_1_arm_1,,,,,,,,,,,,,,,59,,,,,,,,,,,,,,,0,Janice Torres,,,,,,,
+9170,follow_up_2_arm_1,,,,,,,,,,,,,,,60,,,,,,,,,,,,,,,0,Janice Torres,,,,,,,
+9170,follow_up_3_arm_1,,,,,,,,,,,,,,,61,,,,,,,,,,,,,,,0,Janice Torres,,,,,,,
+9170,follow_up_4_arm_1,,,,,,,,,,,,,,,62,,,,,,,,,,,,,,,0,Janice Torres,,,,,,,
+9171,baseline_arm_1,,,,,,,,,,,,,,,65,,,,,,,,,,,,,,,0,Judie Blakey,,,,0,,,
+9171,follow_up_1_arm_1,,,,,,,,,,,,,,,66,,,,,,,,,,,,,,,0,Judie Blakey,,,,0,,,
+9171,follow_up_2_arm_1,,,,,,,,,,,,,,,67,,,,,,,,,,,,,,,0,Judie Blakey,,,,0,,,
+9173,baseline_arm_1,,,,,,,,,,,,,,,23,,,,,,,,,,,,,,,0,Hudson Saltiel,,,,,,,
+9174,baseline_arm_1,,,,,,,,,,,,,,,59,,,,,,,,,,,,,,,0,Juan Delgado,,,,,,,
+9174,follow_up_1_arm_1,,,,,,,,,,,,,,,59,,,,,,,,,,,,,,,0,Juan Delgado,,,,,,,
+9174,follow_up_2_arm_1,,,,,,,,,,,,,,,61,,,,,,,,,,,,,,,0,Juan Delgado,,,,,,,
+9176,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Eric Clarkson,,,,,,,
+9176,follow_up_1_arm_1,,,,,,,,,,,,,,,63,,,,,,,,,,,,,,,1,Eric Clarkson,,,,,,,
+9176,follow_up_2_arm_1,,,,,,,,,,,,,,,64,,,,,,,,,,,,,,,0,Eric Clarkson,,,,,,,
+9177,baseline_arm_1,,,,,,,,,,,,,,,61,,,,,,,,,,,,,,,0,Kenneth Davison,,,,,,,
+9177,follow_up_1_arm_1,,,,,,,,,,,,,,,62,,,,,,,,,,,,,,,0,Kenneth Davison,,,,,,,
+9177,follow_up_2_arm_1,,,,,,,,,,,,,,,63,,,,,,,,,,,,,,,0,Kenneth Davison,,,,,,,
+9177,follow_up_3_arm_1,,,,,,,,,,,,,,,65,,,,,,,,,,,,,,,0,Kenneth Davison,,,,,,,
+9178,baseline_arm_1,,,,,,,,,,,,,,,57,,,,,,,,,,,,,,,0,John Zech,,,,,2018-01-29,,
+9178,follow_up_1_arm_1,,,,,,,,,,,,,,,57,,,,,,,,,,,,,,,0,John Zech,,,,,2018-11-19,,
+9178,follow_up_2_arm_1,,,,,,,,,,,,,,,58,,,,,,,,,,,,,,,0,John Zech,,,,,2020-01-13,,
+9178,follow_up_3_arm_1,,,,,,,,,,,,,,,60,,,,,,,,,,,,,,,0,John Zech,,,,,2021-03-17,,
+9178,follow_up_4_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,John Zech,,,,,,,
+9178,follow_up_5_arm_1,,,,,,,,,,,,,,,61,,,,,,,,,,,,,,,0,John Zech,,,,,2022-02-15,,
+9178,follow_up_6_arm_1,,,,,,,,,,,,,,,62,,,,,,,,,,,,,,,0,John Zech,,,,,2023-08-22,,
+9178,follow_up_7_arm_1,,,,,,,,,,,,,,,63,,,,,,,,,,,,,,,0,John Zech,,,,,2024-10-29,,
+9180,baseline_arm_1,,,,,,,,,,,,,,,67,,,,,,,,,,,,,,,0,Steve Denny,,,,,,,
+9180,follow_up_1_arm_1,,,,,,,,,,,,,,,68,,,,,,,,,,,,,,,0,Steve Denny,,,,,,,
+9181,baseline_arm_1,,,,,,,,,,,,,,,36,,,,,,,,,,,,,,,0,Tracy Hendricks,,,,,,,
+9181,follow_up_1_arm_1,,,,,,,,,,,,,,,37,,,,,,,,,,,,,,,0,Tracy Hendricks,,,,,,,
+9181,follow_up_2_arm_1,,,,,,,,,,,,,,,38,,,,,,,,,,,,,,,0,Tracy Hendricks,,,,,,,
+9182,baseline_arm_1,,,,,,,,,,,,,,,60,,,,,,,,,,,,,,,0,Jeanine Neeley,,,,0,,,
+9182,follow_up_1_arm_1,,,,,,,,,,,,,,,60,,,,,,,,,,,,,,,0,Jeanine Neeley,,,,0,,,
+9182,follow_up_2_arm_1,,,,,,,,,,,,,,,62,,,,,,,,,,,,,,,0,Jeanine Neeley,,,,0,,,
+9182,follow_up_3_arm_1,,,,,,,,,,,,,,,63,,,,,,,,,,,,,,,0,Jeanine Neeley,,,,0,,,
+9182,follow_up_4_arm_1,,,,,,,,,,,,,,,64,,,,,,,,,,,,,,,0,Jeanine Neeley,"Lexapro, depression, 5 mg, AM daily, orally, Feb 26, yes",,,0,2026-04-13,,0
+9184,baseline_arm_1,,,,,,,,,,,,,,,61,,,,,,,,,,,,,,,0,Lillian Thorne,,,,,,,
+9184,follow_up_1_arm_1,,,,,,,,,,,,,,,62,,,,,,,,,,,,,,,0,Lillian Thorne,,,,,2019-05-21,,
+9185,baseline_arm_1,,,,,,,,,,,,,,,58,,,,,,,,,,,,,,,3,Susan Wellman,,,,0,,,
+9186,baseline_arm_1,,,,,,,,,,,,,,,13,,,,,,,,,,,,,,,8,Helen Shoup,,,,,,,
+9186,follow_up_1_arm_1,,,,,,,,,,,,,,,12,,,,,,,,,,,,,,,8,Helen Shoup,,,,,,,
+9186,follow_up_2_arm_1,,,,,,,,,,,,,,,11,,,,,,,,,,,,,,,9,Helen Shoup,,,,,,,
+9186,follow_up_3_arm_1,,,,,,,,,,,,,,,10,,,,,,,,,,,,,,,9,Helen Shoup,,,,,,,
+9186,follow_up_4_arm_1,,,,,,,,,,,,,,,9,,,,,,,,,,,,,,,9,Helen Shoup,,,,,,,
+9187,baseline_arm_1,,,,,,,,,,,,,,,64,,,,,,,,,,,,,,,0,Daniel Aguilar,,,,,,,
+9187,follow_up_1_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Daniel Aguilar,,,,,,,
+9187,follow_up_2_arm_1,,,,,,,,,,,,,,,65,,,,,,,,,,,,,,,0,Daniel Aguilar,,,,,,,
+9187,follow_up_3_arm_1,,,,,,,,,,,,,,,67,,,,,,,,,,,,,,,0,Daniel Aguilar,,,,,,,
+9187,follow_up_4_arm_1,,,,,,,,,,,,,,,68,,,,,,,,,,,,,,,0,Daniel Aguilar,,,,,,,
+9188,baseline_arm_1,,,,,,,,,,,,,,,68,,,,,,,,,,,,,,,0,John Harris,,,,,,,
+9188,follow_up_1_arm_1,,,,,,,,,,,,,,,69,,,,,,,,,,,,,,,0,John Harris,,,,,,,
+9188,follow_up_2_arm_1,,,,,,,,,,,,,,,70,,,,,,,,,,,,,,,3,John Harris,,,,,,,
+9188,follow_up_3_arm_1,,,,,,,,,,,,,,,71,,,,,,,,,,,,,,,3,John Harris,,,,,,,
+9188,follow_up_4_arm_1,,,,,,,,,,,,,,,72,,,,,,,,,,,,,,,3,John Harris,,,,,,,
+9188,follow_up_5_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,John Harris,,,,,,,
+9188,follow_up_6_arm_1,,,,,,,,,,,,,,,73,,,,,,,,,,,,,,,0,John Harris,,,,,,,
+9189,baseline_arm_1,,,,,,,,,,,,,,,45,,,,,,,,,,,,,,,0,Ethan Idenmill,,,,,,,
+9189,follow_up_1_arm_1,,,,,,,,,,,,,,,46,,,,,,,,,,,,,,,0,Ethan Idenmill,,,,,,,
+9189,follow_up_2_arm_1,,,,,,,,,,,,,,,48,,,,,,,,,,,,,,,0,Ethan Idenmill,,,,,,,
+9189,follow_up_3_arm_1,,,,,,,,,,,,,,,49,,,,,,,,,,,,,,,0,Ethan Idenmill,,,,,,,
+9189,follow_up_4_arm_1,,,,,,,,,,,,,,,50,,,,,,,,,,,,,,,0,Ethan Idenmill,,,,,,,
+9189,follow_up_5_arm_1,,,,,,,,,,,,,,,51,,,,,,,,,,,,,,,,Ethan Idenmill,,,,,2024-09-20,,
+9190,baseline_arm_1,,,,,,,,,,,,,,,60,,,,,,,,,,,,,,,3,Howard Wine,,,,0,,,
+9190,follow_up_1_arm_1,,,,,,,,,,,,,,,61,,,,,,,,,,,,,,,3,Howard Wine,,,,0,,,
+9190,follow_up_2_arm_1,,,,,,,,,,,,,,,62,,,,,,,,,,,,,,,0,Howard Wine,,,,0,,,
+9190,follow_up_3_arm_1,,,,,,,,,,,,,,,64,,,,,,,,,,,,,,,0,Howard Wine,,,,0,,,
+9190,follow_up_4_arm_1,,,,,,,,,,,,,,,65,,,,,,,,,,,,,,,0,Howard Wine,,,,0,,,
+9190,follow_up_5_arm_1,,,,,,,,,,,,,,,66,,,,,,,,,,,,,,,0,Howard Wine,,,,0,,,
+9190,follow_up_6_arm_1,,,,,,,,,,,,,,,67,,,,,,,,,,,,,,,0,Howard Wine,,,,0,2025-11-03,,1
+9191,baseline_arm_1,,,,,,,,,,,,,,,58,,,,,,,,,,,,,,,0,Melanie Eccles,,,,,,,
+9192,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Andrew Synnott,,,,,,,
+9192,follow_up_1_arm_1,,,,,,,,,,,,,,,36,,,,,,,,,,,,,,,0,Andrew Synnott,,,,,,,
+9192,follow_up_2_arm_1,,,,,,,,,,,,,,,37,,,,,,,,,,,,,,,0,Andrew Synnott,,,,,,,
+9192,follow_up_3_arm_1,,,,,,,,,,,,,,,41,,,,,,,,,,,,,,,0,Andrew Synnott,,,,,,,
+9194,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Bradley (Brad) Robinson,,,,,,,
+9194,follow_up_1_arm_1,,,,,,,,,,,,,,,28,,,,,,,,,,,,,,,0,Bradley (Brad) Robinson,,,,,,,
+9195,baseline_arm_1,,,,,,,,,,,,,,,51,,,,,,,,,,,,,,,0,Christine Bauder,,,,,,,
+9196,baseline_arm_1,,,,,,,,,,,,,,,64,,,,,,,,,,,,,,,,,,,,,,,
+9197,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+9197,follow_up_1_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+9199,baseline_arm_1,,,,,,,,,,,,,,,62,,,,,,,,,,,,,,,,,,,,,,,
+9200,baseline_arm_1,,,,,,,,,,,,,,,35,,,,,,,,,,,,,,,0,Angela Romero,,,,,,,
+9201,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Ron Sanfilippo,,,,,,,
+9201,follow_up_1_arm_1,,,,,,,,,,,,,,,60,,,,,,,,,,,,,,,0,Ron Sanfilippo,,,,,,,
+9202,baseline_arm_1,,,,,,,,,,,,,,,67,,,,,,,,,,,,,,,0,Ana Biffle,,,,,,,
+9202,follow_up_1_arm_1,,,,,,,,,,,,,,,68,,,,,,,,,,,,,,,0,Ana Biffle,,,,,,,
+9202,follow_up_2_arm_1,,,,,,,,,,,,,,,69,,,,,,,,,,,,,,,0,Ana Biffle,,,,,,,
+9202,follow_up_3_arm_1,,,,,,,,,,,,,,,70,,,,,,,,,,,,,,,0,Ana Biffle,,,,,,,
+9203,baseline_arm_1,,,,,,,,,,,,,,,47,,,,,,,,,,,,,,,0,Steve Wright,,,,,,,
+9203,follow_up_1_arm_1,,,,,,,,,,,,,,,48,,,,,,,,,,,,,,,0,Steve Wright,,,,,,,
+9205,baseline_arm_1,,,,,,,,,,,,,,,59,,,,,,,,,,,,,,,0,Mary Seigel,,,,0,,,
+9205,follow_up_1_arm_1,,,,,,,,,,,,,,,61,,,,,,,,,,,,,,,0,Mary Seigel,,,,0,,,
+9205,follow_up_2_arm_1,,,,,,,,,,,,,,,62,,,,,,,,,,,,,,,0,Mary Seigel,,,,0,,,
+9205,follow_up_3_arm_1,,,,,,,,,,,,,,,63,,,,,,,,,,,,,,,0,Mary Seigel,,,,0,,,
+9205,follow_up_4_arm_1,,,,,,,,,,,,,,,64,,,,,,,,,,,,,,,0,Mary Seigel,,,,0,,,
+9205,follow_up_5_arm_1,,,,,,,,,,,,,,,65,,,,,,,,,,,,,,,0,Mary Siegel,,,,0,2025-05-20,,0
+9205,follow_up_6_arm_1,,,,,,,,,,,,,,,66,,,,,,,,,,,,,,,0,Mary Siegel ,,,,0,2026-04-27,,0
+9206,baseline_arm_1,,,,,,,,,,,,,,,52,,,,,,,,,,,,,,,0,Dominic  Richards,,,,,,,
+9206,follow_up_1_arm_1,,,,,,,,,,,,,,,52,,,,,,,,,,,,,,,0,Dominic  Richards,,,,,,,
+9206,follow_up_2_arm_1,,,,,,,,,,,,,,,55,,,,,,,,,,,,,,,0,Dominic  Richards,,,,,,,
+9207,baseline_arm_1,,,,,,,,,,,,,,,25,,,,,,,,,,,,,,,0,Gabriela (Gaby) Martinez,,,,,,,
+9208,baseline_arm_1,,,,,,,,,,,,,,,66,,,,,,,,,,,,,,,0,Fred Guttentag,,,,,,,
+9209,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Hector Solares,,,,,,,
+9209,follow_up_1_arm_1,,,,,,,,,,,,,,,62,,,,,,,,,,,,,,,0,Hector Solares,,,,,,,
+9210,baseline_arm_1,,,,,,,,,,,,,,,70,,,,,,,,,,,,,,,0,Michael Pierschbacher,,,,0,2022-09-15,,
+9211,baseline_arm_1,,,,,,,,,,,,,,,61,,,,,,,,,,,,,,,0,Teri Hooper,,,,0,,,
+9211,follow_up_1_arm_1,,,,,,,,,,,,,,,63,,,,,,,,,,,,,,,0,Teri Hooper,,,,0,,,
+9211,follow_up_2_arm_1,,,,,,,,,,,,,,,65,,,,,,,,,,,,,,,0,Teri Hooper,,,,0,,,
+9211,follow_up_3_arm_1,,,,,,,,,,,,,,,66,,,,,,,,,,,,,,,0,Teri Hooper,,,,0,,,
+9211,follow_up_4_arm_1,,,,,,,,,,,,,,,67,,,,,,,,,,,,,,,0,Teri Hooper,,,,0,,,
+9211,follow_up_5_arm_1,,,,,,,,,,,,,,,68,,,,,,,,,,,,,,,0,Teri Hooper,"(Albuterol, asthma, q.d, as needed, inh, Jan 1992/ongoing)  (Progeste, menopause, 600 mg, q.d, p.o, November 2012/ongoing)  (Bi-est, menopause, 2.5/34.4 mg, qd, other, November 2012/ongoing)  (Eliquis, A.Fib, 5 mg, qd, October 2024/ongoing)  (metoprolol, high blood pressure, 50 mg, qd, p.o, 2020/ongoing)  (Armour thyroid, hypothyroidism, 60 mg, qd, p.o, 2012/ongoing)  (levonthyroxine, hypothyroidism, 40 mcg, p.o, 2012/2012)",,,0,2026-05-14,,2
+9212,baseline_arm_1,,,,,,,,,,,,,,,38,,,,,,,,,,,,,,,0,Kristin Thornton,,,,,,,
+9213,baseline_arm_1,,,,,,,,,,,,,,,34,,,,,,,,,,,,,,,0,Maricela Bermudez,,,,0,,,
+9213,follow_up_1_arm_1,,,,,,,,,,,,,,,40,,,,,,,,,,,,,,,1,Marciela Bermundez,,,,0,2025-07-09,,
+9214,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Lora Travnicek,,,,,,,
+9214,follow_up_1_arm_1,,,,,,,,,,,,,,,65,,,,,,,,,,,,,,,0,Lora Travnicek,,,,,,,
+9228,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Todd Oneto,,,,,,,
+9229,baseline_arm_1,,,,,,,,,,,,,,,36,,,,,,,,,,,,,,,0,Matthew (Matt) Borek,,,,,,,
+9235,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+9237,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+9241,baseline_arm_1,,,,,,,,,,,,,,,27,,,,,,,,,,,,,,,1,Kendrick Gregan,,,,0,,,
+12731,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Carolyn Bone,,,,,,,
+12731,follow_up_1_arm_1,,,,,,,,,,,,,,,75,,,,,,,,,,,,,,,0,Carolyn Bone,,,,0,,,
+12731,follow_up_2_arm_1,,,,,,,,,,,,,,,75,,,,,,,,,,,,,,,0,Carolyn Bone,,,,0,,,
+12756,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Gareth Emerson,,,,,,,
+12756,follow_up_1_arm_1,,,,,,,,,,,,,,,73,,,,,,,,,,,,,,,2,Gareth Emerson,,,,,,,
+12756,follow_up_2_arm_1,,,,,,,,,,,,,,,74,,,,,,,,,,,,,,,3,Gareth Emerson,,,,,,,
+12756,follow_up_3_arm_1,,,,,,,,,,,,,,,75,,,,,,,,,,,,,,,5,Gareth Emerson,,,,,,,
+12756,follow_up_4_arm_1,,,,,,,,,,,,,,,76,,,,,,,,,,,,,,,3,Gareth Emerson,,,,,,,
+12756,follow_up_5_arm_1,,,,,,,,,,,,,,,77,,,,,,,,,,,,,,,2,Gareth Emerson,,,,,,,
+12756,follow_up_6_arm_1,,,,,,,,,,,,,,,78,,,,,,,,,,,,,,,1,Gareth Emerson,,,,,,,
+12756,follow_up_7_arm_1,,,,,,,,,,,,,,,79,,,,,,,,,,,,,,,1,Gareth Emerson,,,,,,,
+15518,baseline_arm_1,,,,,,,,,,,,,,,48,,,,,,,,,,,,,,,0,Renato Shaffer,,,,,,,
+15518,follow_up_1_arm_1,,,,,,,,,,,,,,,50,,,,,,,,,,,,,,,0,Renato Shaffer,,,,,,,
+15518,follow_up_2_arm_1,,,,,,,,,,,,,,,51,,,,,,,,,,,,,,,1,Renato Shaffer,,,,,,,
+15518,follow_up_3_arm_1,,,,,,,,,,,,,,,52,,,,,,,,,,,,,,,0,Renato Shaffer,,,,,,,
+15523,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Allen Beebe,,,,,,,
+15523,follow_up_1_arm_1,,,,,,,,,,,,,,,60,,,,,,,,,,,,,,,1,Allen Beebe,,,,0,,,
+15523,follow_up_2_arm_1,,,,,,,,,,,,,,,61,,,,,,,,,,,,,,,0,Allen Beebe,,,,0,,,
+15523,follow_up_3_arm_1,,,,,,,,,,,,,,,62,,,,,,,,,,,,,,,2,Allen Beebe,,,,0,,,
+15523,follow_up_4_arm_1,,,,,,,,,,,,,,,63,,,,,,,,,,,,,,,4,Allen Beebe,,,,0,,,
+15523,follow_up_5_arm_1,,,,,,,,,,,,,,,64,,,,,,,,,,,,,,,3,Allen Beebe,,,,0,,,
+15523,follow_up_6_arm_1,,,,,,,,,,,,,,,65,,,,,,,,,,,,,,,2,Allen Beebe,,,,0,,,
+15523,follow_up_7_arm_1,,,,,,,,,,,,,,,66,,,,,,,,,,,,,,,2,Allen Beebe,,,,0,,,
+15546,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Charmaine Lawrence,,,,,,,
+15546,follow_up_1_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Charmaine Lawrence,,,,,,,
+15546,follow_up_2_arm_1,,,,,,,,,,,,,,,67,,,,,,,,,,,,,,,2,Charmaine Lawrence,,,,,2013-07-23,,
+15546,follow_up_3_arm_1,,,,,,,,,,,,,,,68,,,,,,,,,,,,,,,0,Charmaine Lawrence,,,,,2014-05-29,,
+15546,follow_up_4_arm_1,,,,,,,,,,,,,,,69,,,,,,,,,,,,,,,0,Charmaine Lawrence,,,,,2015-04-27,,
+15546,follow_up_5_arm_1,,,,,,,,,,,,,,,70,,,,,,,,,,,,,,,0,Charmaine Lawrence,,,,,2016-05-17,,
+15546,follow_up_6_arm_1,,,,,,,,,,,,,,,71,,,,,,,,,,,,,,,0,Charmaine Lawrence,,,,,2017-07-11,,
+15546,follow_up_7_arm_1,,,,,,,,,,,,,,,72,,,,,,,,,,,,,,,0,Charmaine Lawrence,,,,,2018-08-15,,
+15546,follow_up_8_arm_1,,,,,,,,,,,,,,,73,,,,,,,,,,,,,,,0,Charmaine Lawrence,,,,,2019-09-04,,
+15550,baseline_arm_1,,,,,,,,,,,,,,,60,,,,,,,,,,,,,,,0,Doug Shulte,,,,0,,,
+15550,follow_up_1_arm_1,,,,,,,,,,,,,,,60,,,,,,,,,,,,,,,0,Doug Shulte,,,,0,,,
+15550,follow_up_2_arm_1,,,,,,,,,,,,,,,61,,,,,,,,,,,,,,,0,Doug Shulte,,,,0,,,
+15550,follow_up_3_arm_1,,,,,,,,,,,,,,,62,,,,,,,,,,,,,,,0,Doug Shulte,,,,0,,,
+15550,follow_up_4_arm_1,,,,,,,,,,,,,,,64,,,,,,,,,,,,,,,0,Doug Shulte,,,,0,,,
+15550,follow_up_5_arm_1,,,,,,,,,,,,,,,65,,,,,,,,,,,,,,,0,Doug Shulte,,,,0,,,
+15550,follow_up_6_arm_1,,,,,,,,,,,,,,,65,,,,,,,,,,,,,,,0,Doug Shulte,,,,0,,,
+15550,follow_up_7_arm_1,,,,,,,,,,,,,,,67,,,,,,,,,,,,,,,0,Doug Shulte,,,,0,,,
+15550,follow_up_8_arm_1,,,,,,,,,,,,,,,68,,,,,,,,,,,,,,,0,Doug Shulte,,,,0,,,
+15550,follow_up_9_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Doug Shulte,,,,,,,
+15550,follow_up_10_arm_1,,,,,,,,,,,,,,,69,,,,,,,,,,,,,,,0,Doug Shulte,,,,0,,,
+15550,follow_up_11_arm_1,,,,,,,,,,,,,,,70,,,,,,,,,,,,,,,0,Doug Shulte,,,,0,,,
+15550,follow_up_12_arm_1,,,,,,,,,,,,,,,71,,,,,,,,,,,,,,,0,Doug Shulte,,,,0,2025-05-19,,5.5
+15550,follow_up_13_arm_1,,,,,,,,,,,,,,,72,,,,,,,,,,,,,,,0,Doug Schulte,,,,0,2026-07-16,,2
+HENA88,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Amber Henderson,,,,,,,
+test,baseline_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-04-16,,
+test,follow_up_1_arm_1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
