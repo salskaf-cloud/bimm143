@@ -1,0 +1,50 @@
+---
+title: "Class 4 First Steps with R"
+author: "Sally Alskaf"
+output: html_document
+date: "2026-10-08"
+---
+
+```{r}
+x <- 1:50
+plot(x)
+```
+
+
+```{r}
+plot(x, sin(x))
+```
+
+
+```{r}
+
+plot(x, sin(x), typ = "l")
+```
+
+
+
+```{r}
+
+plot(x, sin(x), type = "l", col = "blue")
+```
+
+
+```{r}
+plot(x, sin(x), type = "l", col = "blue", lwd = 3)
+```
+
+
+```{r}
+log(10)
+```
+
+
+```{r}
+?log
+log(10, base = 10)
+```
+
+```{r}
+log(10, base = 2)
+```
+
