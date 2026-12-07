@@ -1,0 +1,112 @@
+---
+title: "Class 15: Using AWS Instances"
+author: "Sally Alskaf 200030255"
+format: html
+editor: visual
+toc: true
+---
+
+## Q1
+
+> Q1. What does the star character accomplish in gunzip \*.faa.gz command here? Ask Barry, or your class neighbor, if you are not sure!
+
+- The star `*` feature or command will basically allow us to decompress the files that we have un our directory that have an ending with .faa.gz
+
+## Q2
+
+> Q2. How many sequences are in this mouse.1.protein.faa file? Hint: Try using grep to figure this out…
+
+- The number of protien sequences in the mouse.1.protien.faa file is 57,055.
+
+## Q3
+
+> Q3. What happens if you run the above head command without the \> mm-first.fa part?
+
+- If we run the above head command withou the mm-first.fa part, the first 11 lines of our data will be in the terminal.
+
+## Q4
+
+> Q4. What happens if you were to use two ‘\>’ symbols (i.e. \>\> mm-first.fa)?
+
+- If we use the `>>` arrows they will add the new output we have in the end of the mm-first.fa while also keeping the data that's there before.
+
+## Q5
+
+> Q5. How would you determine how many sequences are in the mm-second.fa file?
+
+- One way I can determine how many sequences are in the mm-second.fa file is by counting all the lines that start with the a single arrow \>. Our file has 95 fasta records.
+
+## Q6
+
+> Q6. From reading your results into R how many alignments did we generate statistics for in total?
+
+```{r}
+res <- read.delim(
+  "~/Desktop/class15/mm-second.x.zebrafish.tsv",
+  header = FALSE
+)
+
+colnames(res) <- c(
+  "qseqid", "sseqid", "pident", "length", "mismatch", "gapopen",
+  "qstart", "qend", "sstart", "send", "evalue", "bitscore"
+)
+
+nrow(res)
+```
+
+-We had 52447 alignments.
+
+## Q7
+
+> Q7. Using the ggplot2 package make a histogram of the bitscore values. What do you notice here? Recall that larger bitscores are better. What are the 6 number summary statistics of these bitscore values?
+
+```{r}
+library(ggplot2)
+
+ggplot(res, aes(x = bitscore)) +
+  geom_histogram(bins = 50) +
+  labs(x = "Bit score", y = "Number of alignments")
+
+summary(res$bitscore)
+```
+
+- The majority of our bitscores were in the 200-250 ranges and the plot also has a peak in the 200-250 regions indicating a high number of alignments, the 6 number summary we have are Min (26.2), Mean(223.3), Median(225.0), Max(897.0), 1st Qu(184.0),3rd Qu(266.0).
+
+## Q8
+
+> Q8. From a new plot determine if there is a straightforward relationship between percent identity (pident) and bitscore (bitscore) for the alignments we generated (i.e. a plot of pident vs bitscore)?
+
+```{r}
+ggplot(res, aes(x = pident, y = bitscore)) +
+  geom_point(alpha = 0.15, size = 0.7) +
+  labs(x = "Percent identity", y = "Bit score")
+```
+
+- From the above plot we can see that the factor of percent identity and bit cores a little bit related. Our alignments in the 40% area had a huge range between 30-650. The alignment length factor can also affect our bit scores.
+
+## Q9
+
+> Q9. Finally, generate the following plot with associated trend line?
+
+```{r}
+ggplot(res, aes(x = pident * length, y = bitscore)) +
+  geom_point(alpha = 0.15, size = 0.7) +
+  geom_smooth(method = "lm", formula = y ~ x, color = "red", se = FALSE) +
+  labs(x = "Percent identity × alignment length", y = "Bit score")
+```
+
+- We can see a trend were as our bit scores increases the percent identity that is multiplied by alignment length also increases. The function qend - qstart + 1 is going to count the query resides , and the alignment length is going to count all of our alignment columns even the ones that have gaps within the query.
+
+## Q10
+
+> Q10. Can you generate a similar plot with -log(evalue) on the y-axis? Why do we typically work with -log values in this case? Note that an E-value of exactly 0 gives Inf here, so those points will be dropped from your plot.
+
+```{r}
+ggplot(subset(res, evalue > 0),
+       aes(x = pident * length, y = -log(evalue))) +
+  geom_point(alpha = 0.15, size = 0.7) +
+  geom_smooth(method = "lm", formula = y ~ x, color = "red", se = FALSE) +
+  labs(x = "Percent identity × alignment length", y = "-log(E-value)")
+```
+
+- When we use the -log(E values) in our data analysis it makes it more easier and simpler to plot our data because it will yield smaller significant E values look higher plotted on our plot above, it will also help us remove the zero E values because they produce an infinite result.
